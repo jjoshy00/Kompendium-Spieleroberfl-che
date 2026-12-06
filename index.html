@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abenteurer-Kompendium</title>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main class="start">
+  <h1>Abenteurer-Kompendium</h1>
+  <p class="sub">Wo spielst du gerade?</p>
+  <div class="choices">
+    <a class="choice" href="zuhause/">
+      <span class="big">Zuhause</span>
+      <span class="small">Charakter vorbereiten, auch wenn der Spielleiter-PC aus ist</span>
+    </a>
+    <button class="choice" id="tisch" type="button">
+      <span class="big">Zum Tisch</span>
+      <span class="small" id="tisch-info">Live mit dem Spielleiter</span>
+    </button>
+  </div>
+  <p class="hint" id="hinweis" hidden></p>
+  <details class="manual">
+    <summary>Adresse von Hand eintragen</summary>
+    <p class="small">Nur nötig, wenn „Zum Tisch“ nicht klappt und der Spielleiter dir eine Adresse geschickt hat.</p>
+    <form id="manual-form">
+      <input id="manual" type="url" placeholder="https://…trycloudflare.com" autocomplete="off">
+      <button type="submit">Öffnen</button>
+    </form>
+  </details>
+</main>
+<script>
+// Der Server des Spielleiters schreibt seine aktuelle Internet-Adresse in server.json (dieses Repository).
+// Über die GitHub-Schnittstelle gelesen, damit eine neue Adresse sofort ankommt (die Website selbst wird bis zu 10 Minuten zwischengespeichert).
+const REPO = 'jjoshy00/Kompendium-Spieleroberfl-che';
+const info = document.getElementById('tisch-info');
+const hinweis = document.getElementById('hinweis');
+let server = null;
+
+async function ladeAdresse() {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/server.json`, { headers: { accept: 'application/vnd.github.raw+json' }, cache: 'no-store' });
+    if (r.ok) return await r.json();
+  } catch {}
+  try {
+    const r = await fetch('server.json?t=' + Date.now(), { cache: 'no-store' });
+    if (r.ok) return await r.json();
+  } catch {}
+  return null;
+}
+
+function seit(iso) {
+  const d = new Date(iso); if (isNaN(d)) return '';
+  return d.toLocaleString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+}
+
+ladeAdresse().then((s) => {
+  server = s;
+  if (s && s.adresse) info.textContent = `Server läuft seit ${seit(s.seit)}`;
+  else if (s) info.textContent = `Server gerade nicht erreichbar${s.seit ? ` (zuletzt ${seit(s.seit)})` : ''}`;
+  else info.textContent = 'Noch keine Adresse gemeldet';
+});
+
+document.getElementById('tisch').addEventListener('click', async () => {
+  if (!server) server = await ladeAdresse();
+  if (server && server.adresse) { location.href = server.adresse; return; }
+  hinweis.hidden = false;
+  hinweis.textContent = 'Der Spielleiter-Server ist gerade nicht übers Internet erreichbar. Frag den Spielleiter, ob start.bat und internet.bat laufen, oder nutze „Zuhause“.';
+});
+
+document.getElementById('manual-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  let url = document.getElementById('manual').value.trim();
+  if (!url) return;
+  if (!/^https?:\/\//.test(url)) url = 'https://' + url;
+  location.href = url;
+});
+</script>
+</body>
+</html>
