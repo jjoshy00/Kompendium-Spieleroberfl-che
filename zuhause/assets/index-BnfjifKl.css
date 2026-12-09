@@ -1795,7 +1795,88 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 .give-turn { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .plan-search { width: auto; flex: 0 1 220px; }
 .practice-abort { display: flex; gap: 6px; justify-content: flex-end; flex-wrap: wrap; margin-bottom: 6px; }
-.practice-own-dice { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; margin: 6px 0; }
+label.practice-own-dice { display: flex; flex-direction: row; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; padding: 8px 10px; border: 1px solid var(--border, #555); border-radius: 8px; font-weight: 600; }
+label.practice-own-dice input { width: auto; margin: 0; }
+label.practice-own-dice .muted { font-weight: normal; }
+
+/* ---------- Würfel-Animation und Trefferanzeige ---------- */
+.combatant { position: relative; }
+.combatant.striking { outline: 3px solid #d0302a; outline-offset: -3px; box-shadow: inset 0 0 14px rgba(208, 48, 42, 0.75); transition: outline-color 0.1s; }
+.combatant.hit-phys, .combatant.hit-mag { animation: hit-shake 0.38s ease-out; }
+.combatant.hit-phys .combatant-avatar { animation: hit-flash-red 0.6s ease-out; }
+.combatant.hit-mag .combatant-avatar { animation: hit-flash-blue 0.6s ease-out; }
+.hit-float {
+  position: absolute; left: 50%; top: 42%; z-index: 5; pointer-events: none;
+  font: 900 1.9rem/1 Georgia, serif; letter-spacing: 0.02em;
+  -webkit-text-stroke: 1.5px rgba(0, 0, 0, 0.75); paint-order: stroke fill;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  animation: hit-float 1.15s ease-out forwards;
+}
+.hit-float.phys { color: #ff3b30; }
+.hit-float.mag { color: #5aa8ff; }
+.hit-float.heal { color: #4cd964; }
+.hit-float.armor { color: #d8d8d8; font-size: 1.4rem; }
+@keyframes hit-float {
+  0% { transform: translate(-50%, 10px) scale(0.6); opacity: 0; }
+  15% { transform: translate(-50%, -6px) scale(1.25); opacity: 1; }
+  30% { transform: translate(-50%, -12px) scale(1); }
+  100% { transform: translate(-50%, -36px) scale(1); opacity: 0; }
+}
+@keyframes hit-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); } 40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); } 80% { transform: translateX(2px); }
+}
+@keyframes hit-flash-red { 0% { filter: none; } 20% { filter: sepia(1) saturate(6) hue-rotate(-50deg) brightness(0.9); } 100% { filter: none; } }
+@keyframes hit-flash-blue { 0% { filter: none; } 20% { filter: sepia(1) saturate(5) hue-rotate(180deg); } 100% { filter: none; } }
+
+.dice-show {
+  position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at center, rgba(20, 12, 4, 0.55), rgba(0, 0, 0, 0.78));
+  animation: dice-fade 0.18s ease-out; cursor: pointer; padding: 16px;
+}
+.dice-show.entry { cursor: default; }
+@keyframes dice-fade { from { opacity: 0; } to { opacity: 1; } }
+.dice-show-box {
+  display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 420px; width: 100%;
+  color: #f3e6c4; text-align: center;
+}
+.dice-show.entry .dice-show-box { background: rgba(30, 20, 10, 0.92); border: 2px solid #b88a3a; border-radius: 12px; padding: 18px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.6); }
+.dice-show-label { font: 700 1.15rem var(--font-title, Georgia), serif; text-shadow: 0 2px 4px #000; }
+.dice-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; min-height: 90px; }
+.dice-more { font: 700 1.3rem Georgia, serif; }
+.die { position: relative; display: inline-flex; align-items: center; justify-content: center; }
+.die svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.die-body { fill: #2b1d10; stroke: #e2b456; stroke-width: 4; stroke-linejoin: round; filter: drop-shadow(0 0 6px rgba(226, 180, 86, 0.45)); }
+.die-edges { fill: none; stroke: rgba(226, 180, 86, 0.45); stroke-width: 2; stroke-linejoin: round; }
+.die-value { position: relative; font: 800 1.6rem/1 Georgia, serif; color: #fbe7b2; text-shadow: 0 1px 3px #000; }
+.die.big .die-value { font-size: 2.6rem; }
+.die-sides { position: absolute; bottom: -16px; font-size: 0.7rem; color: #c9b58a; }
+.die.rolling { animation: die-tumble 0.32s linear infinite; }
+.die.rolling .die-value { opacity: 0.75; }
+.die.landed { animation: die-land 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.die.crit-hi .die-body { stroke: #ffe066; fill: #4a3410; filter: drop-shadow(0 0 16px #ffd23f); }
+.die.crit-lo .die-body { stroke: #c0392b; fill: #2a0d0a; filter: drop-shadow(0 0 14px #c0392b); }
+@keyframes die-tumble {
+  0% { transform: translateY(0) rotate(0deg) scale(1); }
+  25% { transform: translateY(-14px) rotate(95deg) scale(1.06); }
+  50% { transform: translateY(0) rotate(180deg) scale(0.96); }
+  75% { transform: translateY(-8px) rotate(275deg) scale(1.03); }
+  100% { transform: translateY(0) rotate(360deg) scale(1); }
+}
+@keyframes die-land { 0% { transform: scale(1.35); } 100% { transform: scale(1); } }
+.dice-total { font: 900 2.4rem/1 Georgia, serif; color: #ffe9a8; text-shadow: 0 0 12px rgba(255, 200, 80, 0.8), 0 2px 4px #000; opacity: 0; transform: scale(0.6); transition: opacity 0.2s, transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1); min-height: 2.4rem; }
+.dice-total.visible { opacity: 1; transform: scale(1); }
+.dice-total.crit-hi { color: #ffe066; }
+.dice-total.crit-lo { color: #ff6b5b; text-shadow: 0 0 12px rgba(200, 40, 30, 0.9), 0 2px 4px #000; }
+.dice-skip { color: #c9b58a; }
+.dice-entry-field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.dice-entry-field input { font-size: 1.6rem; text-align: center; width: 8rem; margin: 0 auto; }
+.practice-fight label.practice-own-dice-live, label.practice-own-dice-live { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
+label.practice-own-dice-live input { width: auto; margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .die.rolling, .die.landed, .combatant.hit-phys, .combatant.hit-mag, .hit-float { animation-duration: 0.01s; }
+}
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
