@@ -1772,6 +1772,12 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
   .plan-layout { grid-template-columns: 1fr; }
   .plan-toc { position: static; max-height: none; }
 }
+.plan-bar select, .plan-block-edit-head select, .plan-chapter-edit-head select { width: auto; flex: 0 0 auto; max-width: 260px; }
+.plan-block-edit-head input { width: auto; min-width: 120px; }
+.plan-chapter-edit-head input { width: auto; flex: 1 1 200px; }
+.plan-block-edit > .row-actions select { width: auto; max-width: 320px; }
+.give-turn { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.plan-search { width: auto; flex: 0 1 220px; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }

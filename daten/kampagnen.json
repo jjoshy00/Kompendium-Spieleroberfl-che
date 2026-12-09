@@ -1,1 +1,1 @@
-{"kampagnen":[],"independent":true,"races":["mensch","wichtel","zwerg"],"classIds":[2,3,4,6,7,8,10,11,12]}
+{"kampagnen":[{"id":1,"name":"Weihnachtskampagne","rules":{"armorFactor":5,"races":[]},"items":[],"mapName":null}],"independent":true,"races":["mensch","wichtel","zwerg"],"classIds":[2,3,4,6,7,8,10,11,12]}
