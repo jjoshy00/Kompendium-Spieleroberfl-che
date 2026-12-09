@@ -1727,6 +1727,51 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 .practice-pick-item { padding: 3px 6px; border-radius: 6px; border: 1px solid transparent; }
 .practice-pick-item.on { border-color: var(--border, #c9b38a); }
 .practice-pick-actions { display: flex; gap: 6px; margin: 6px 0; }
+
+/* Ablaufplan der Kampagne */
+.plan-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.plan-bar .segmented { flex-wrap: nowrap; }
+.plan-layout { display: grid; grid-template-columns: 230px 1fr; gap: 12px; align-items: start; }
+.plan-toc { position: sticky; top: 8px; max-height: calc(100vh - 16px); overflow: auto; display: flex; flex-direction: column; gap: 2px; }
+.plan-toc-group { font-family: var(--font-title); margin-top: 8px; color: var(--accent); }
+.plan-toc-item { display: flex; justify-content: space-between; gap: 6px; text-align: left; background: none; border: none; color: var(--text); font-weight: normal; padding: 4px 6px; border-radius: 6px; }
+.plan-toc-item:hover { background: var(--bg-2); }
+.plan-toc-item.done span:first-child { text-decoration: line-through; opacity: .6; }
+.plan-toc-item.current { outline: 1px solid var(--accent); }
+.plan-next-toc { margin-top: 8px; }
+.plan-doc { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.plan-group-title { font-family: var(--font-title); margin: 10px 0 4px; border-bottom: 1px solid var(--border); }
+.plan-chapter { scroll-margin-top: 10px; }
+.plan-chapter-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.plan-block { display: flex; gap: 10px; padding: 8px 10px; border-left: 3px solid var(--border); margin: 8px 0; scroll-margin-top: 70px; border-radius: 4px; }
+.plan-block.kind-vorlesen { border-left-color: var(--accent); background: rgba(200, 170, 110, .10); }
+.plan-block.kind-vorlesen .plan-text { font-family: var(--font-story); font-size: 1.08em; font-style: italic; }
+.plan-block.kind-kampf { border-left-color: var(--danger); }
+.plan-block.kind-aufgabe { border-left-color: var(--good); }
+.plan-block.done { opacity: .5; }
+.plan-block.current { opacity: 1; box-shadow: 0 0 0 2px var(--accent); }
+.plan-block-body { flex: 1; min-width: 0; }
+.plan-block-kind { font-size: .85em; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.plan-block-kind strong { text-transform: none; letter-spacing: 0; color: var(--text); font-size: 1.1em; }
+.plan-text { white-space: pre-wrap; margin-top: 4px; }
+.plan-encounter { margin-top: 6px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; }
+.plan-goon { margin-top: 8px; }
+.plan-check input { width: 20px; height: 20px; }
+.plan-end { text-align: center; }
+.plan-chapter-edit-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.plan-title-input { font-family: var(--font-title); font-size: 1.2em; flex: 1 1 220px; }
+.plan-block-edit { border-left: 3px solid var(--border); padding: 6px 8px; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; }
+.plan-block-edit.kind-vorlesen { border-left-color: var(--accent); }
+.plan-block-edit.kind-kampf { border-left-color: var(--danger); }
+.plan-block-edit.kind-aufgabe { border-left-color: var(--good); }
+.plan-block-edit-head { display: flex; gap: 6px; align-items: center; }
+.plan-block-edit-head input { flex: 1; }
+.plan-block-edit textarea { width: 100%; box-sizing: border-box; }
+.plan-add { align-items: center; }
+@media (max-width: 760px) {
+  .plan-layout { grid-template-columns: 1fr; }
+  .plan-toc { position: static; max-height: none; }
+}
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
