@@ -1703,3 +1703,11 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 .home-new .modal-actions { margin-top: 1rem; }
 .home-card .badge { justify-self: start; margin-left: 0; }
 
+
+.home-missing { margin: .8rem 0 0; text-align: right; }
+.home-new-actions { flex-wrap: wrap; }
+@media (max-width: 520px) {
+  .home-missing { text-align: left; }
+  .home-new-actions { flex-direction: column-reverse; align-items: stretch; }
+  .home-new-actions button { width: 100%; }
+}
