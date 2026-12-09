@@ -1877,6 +1877,20 @@ label.practice-own-dice-live input { width: auto; margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   .die.rolling, .die.landed, .combatant.hit-phys, .combatant.hit-mag, .hit-float { animation-duration: 0.01s; }
 }
+
+/* Übungskampf-Knopf im Bogen auffällig (09.12.2026) */
+button.practice-button { display: inline-flex; align-items: center; gap: .5rem; padding: .45rem .9rem; border-radius: 10px; background: linear-gradient(180deg, #c0392b, #8e2418); color: #fff7e8; border: 2px solid var(--accent); box-shadow: 0 2px 10px #0006, 0 0 0 0 var(--accent); font-family: var(--font-title); text-align: left; line-height: 1.1; }
+button.practice-button:hover { filter: brightness(1.12); box-shadow: 0 2px 14px #000a, 0 0 10px var(--accent); }
+button.practice-button img, button.practice-button .game-icon { width: 1.8rem; height: 1.8rem; }
+button.practice-button span { display: flex; flex-direction: column; }
+button.practice-button strong { font-size: 1.05rem; }
+button.practice-button small { font-family: inherit; font-size: .7rem; opacity: .85; font-weight: normal; }
+
+/* Keine Aktion mehr: Zug beenden groß (09.12.2026) */
+.end-turn-hint { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; margin: .4rem 0 .6rem; padding: .5rem .7rem; border: 2px solid var(--accent); border-radius: 10px; background: color-mix(in srgb, var(--accent) 18%, transparent); font-weight: 600; }
+button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 700; animation: end-turn-pulse 1.6s ease-in-out infinite; }
+@keyframes end-turn-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 70%, transparent); } 50% { box-shadow: 0 0 0 7px transparent; } }
+@media (max-width: 600px) { button.end-turn-big { width: 100%; } }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
