@@ -1686,7 +1686,7 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 
 /* ---------- Übungskampf (09.12.2026) ---------- */
 .sheet-header-buttons { display: flex; gap: .4rem; flex-wrap: wrap; align-items: flex-start; }
-.practice-modal { width: min(980px, 96vw); max-height: 92vh; overflow-y: auto; }
+.modal.practice-modal { width: min(980px, 96vw); max-width: none; max-height: calc(100dvh - 2rem); overflow-y: auto; }
 .practice-modal h2 small { font-size: .8rem; font-weight: normal; }
 .practice-foes { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-bottom: .8rem; }
 .practice-foe { display: grid; grid-template-columns: 64px 1fr auto; gap: .5rem; align-items: center; padding: .45rem; border: 2px solid var(--border); border-radius: 8px; background: var(--bg-2); }
