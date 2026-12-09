@@ -40,6 +40,53 @@
     "race": "wichtel"
    },
    "geaendert": "2026-12-09T09:40:55.847Z"
+  },
+  {
+   "key": "q8lcwox5",
+   "name": "Testo",
+   "classId": 12,
+   "abilityIds": [
+    123,
+    125,
+    126,
+    124,
+    129,
+    133
+   ],
+   "portrait": {
+    "parts": {
+     "ohren": "haengend.png",
+     "basis": "rund.png",
+     "kleidung": "gauner.png",
+     "augen": "seitenblick.png",
+     "augenbrauen": "kantig.png",
+     "extras": "wangenroete.png",
+     "mund": "zaehne.png",
+     "bart": null,
+     "nase": "klein.png",
+     "haare": "strubbelig.png",
+     "kopfbedeckung": "kopftuch.png"
+    },
+    "colors": {
+     "basis": "#e6b391",
+     "kleidung": "#1e2f5a",
+     "augen": "#b22222",
+     "mund": "#c97b7b",
+     "haare": "#2b1d14",
+     "augenbrauen": "#2b1d14",
+     "bart": "#3b4fa8"
+    },
+    "race": "wichtel"
+   },
+   "entwurf": false,
+   "geaendert": "2026-12-09T18:36:47.320Z",
+   "campaignId": 1,
+   "skill": {
+    "str": 2,
+    "dex": 2,
+    "con": 1
+   },
+   "race": "wichtel"
   }
  ]
 }
