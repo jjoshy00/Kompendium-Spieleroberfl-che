@@ -1,1 +1,45 @@
-{}
+{
+ "v": 1,
+ "charaktere": {},
+ "neu": [
+  {
+   "key": "tua6kwf1",
+   "name": "Test",
+   "classId": 2,
+   "abilityIds": [
+    7,
+    4,
+    10,
+    8,
+    11,
+    3
+   ],
+   "portrait": {
+    "parts": {
+     "kleidung": "magier.png",
+     "augenbrauen": "wuetend.png",
+     "extras": "wangenroete.png",
+     "mund": "skeptisch.png",
+     "nase": "klein.png",
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "augen": "boese.png",
+     "bart": null,
+     "haare": "locken-kurz.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#d49975",
+     "kleidung": "#1b4d2e",
+     "augen": "#3a6b8f",
+     "mund": "#c97b7b",
+     "haare": "#c9a15b",
+     "augenbrauen": "#c9a15b",
+     "bart": "#7a2e8f"
+    },
+    "race": "wichtel"
+   },
+   "geaendert": "2026-12-09T09:40:55.847Z"
+  }
+ ]
+}
