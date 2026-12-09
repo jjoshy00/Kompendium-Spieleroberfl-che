@@ -1,1 +1,1 @@
-{"kampagnen":[{"id":1,"name":"Weihnachten 2026","rules":{"armorFactor":5,"unarmedDice":"1W4","gold":15000,"races":["wichtel"],"classIds":[2,8,3,10,4,11,6,12,7],"currency":"Wunschfunken","currencySmall":"Wunschkrümmel","mapId":2},"items":[],"mapName":"2"}],"independent":false,"races":[],"classIds":[]}
+{"kampagnen":[{"id":1,"name":"Weihnachtskampagne","rules":{"armorFactor":5,"races":[]},"items":[],"mapName":null}],"independent":true,"races":["mensch","wichtel","zwerg"],"classIds":[2,3,4,6,7,8,10,11,12]}
