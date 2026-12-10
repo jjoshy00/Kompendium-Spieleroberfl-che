@@ -87,6 +87,48 @@
     "con": 1
    },
    "race": "wichtel"
+  },
+  {
+   "key": "euksflrn",
+   "name": "Killi",
+   "classId": 7,
+   "abilityIds": [
+    71,
+    73,
+    68,
+    69,
+    75,
+    79
+   ],
+   "portrait": {
+    "parts": {
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "kleidung": "krieger.png",
+     "augen": "boese.png",
+     "augenbrauen": "kantig.png",
+     "extras": null,
+     "mund": "neutral.png",
+     "bart": null,
+     "nase": "stups.png",
+     "haare": "seitenscheitel.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#cd926d",
+     "kleidung": "#b3261e",
+     "augen": "#3d2314",
+     "mund": "#7a4a3c",
+     "haare": "#c9a15b",
+     "augenbrauen": "#c9a15b",
+     "bart": "#3b4fa8"
+    },
+    "race": "wichtel"
+   },
+   "entwurf": true,
+   "geaendert": "2026-12-10T20:19:47.905Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
