@@ -1380,24 +1380,6 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 .lesson-card { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; padding: .6rem; border-radius: 8px; background: rgba(255, 245, 220, .08); border: 1px solid var(--border); }
 .lesson-img { width: 56px; height: 56px; object-fit: contain; }
 
-/* Adventskalender */
-.advent { max-width: 760px; }
-.advent-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: .5rem; margin: .6rem 0; }
-@media (max-width: 560px) { .advent-grid { grid-template-columns: repeat(4, 1fr); } }
-.advent-door { position: relative; aspect-ratio: 1; border-radius: 8px; border: 2px dashed rgba(255, 230, 180, .45); background: linear-gradient(145deg, #6b1f1f, #3d1212);
-  display: flex; align-items: center; justify-content: center; padding: 0; overflow: hidden; }
-.advent-door.ready { border-style: solid; border-color: var(--accent); box-shadow: 0 0 10px rgba(240, 190, 80, .45); cursor: pointer; }
-.advent-door.closed { opacity: .55; }
-.advent-door.opened { background: linear-gradient(145deg, #2d3b25, #1c2618); border-style: solid; }
-.advent-door img { position: absolute; inset: 12%; width: 76%; height: 76%; object-fit: contain; opacity: .9; }
-.advent-num { font-family: var(--font-title); font-size: 1.4rem; color: #fbe7c0; text-shadow: 0 1px 2px #000; position: relative; }
-.advent-door.opened .advent-num { position: absolute; top: 2px; left: 6px; font-size: .9rem; }
-.advent-detail { border: 1px solid var(--border); border-radius: 8px; padding: .6rem; }
-.advent-editor { display: flex; flex-direction: column; gap: .35rem; margin: .6rem 0; }
-.advent-edit-row { display: grid; grid-template-columns: 2rem minmax(120px, 1fr) minmax(160px, 1.2fr) 4rem auto minmax(140px, 1.4fr); gap: .4rem; align-items: center; }
-.advent-edit-row .advent-num { font-size: 1rem; color: var(--accent); }
-@media (max-width: 900px) { .advent-edit-row { grid-template-columns: 2rem 1fr 1fr; } }
-
 /* Innenräume (Grundriss-Editor) */
 .interior-screen { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1rem; padding: 1rem; min-height: 100%; }
 @media (max-width: 820px) { .interior-screen { grid-template-columns: 1fr; } }
@@ -1947,6 +1929,26 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .starter-buy { margin-left: auto; display: flex; align-items: center; gap: .6em; }
 .campaign-kit { border-left: 3px solid var(--accent, #c9a14a); padding-left: .6em; margin: .4em 0; }
 .campaign-kit-head { display: flex; align-items: center; gap: .5em; }
+.group-members { display: flex; flex-wrap: wrap; gap: .15em; margin: .2em 0; }
+.group-members .chip { padding: .1em .5em; cursor: pointer; color: inherit; }
+.group-members .chip.active { background: var(--accent, #b33); color: #fff; border-color: transparent; }
+.group-members .chip.dead { opacity: .4; text-decoration: line-through; cursor: default; }
+.plan-block.kind-setting { border-left-color: #6a8caf; background: rgba(106, 140, 175, .08); }
+.plan-block.kind-aktion { border-left-color: var(--accent); background: rgba(200, 170, 110, .06); }
+.plan-block-edit.kind-setting { border-left-color: #6a8caf; }
+.plan-block-edit.kind-aktion { border-left-color: var(--accent); }
+.plan-folder > summary { cursor: pointer; font-family: var(--font-title); color: var(--accent); margin-top: 8px; }
+.plan-folder[open] > summary { margin-bottom: 2px; }
+.plan-toc-item.focused { background: var(--bg-2); font-weight: bold; }
+.plan-focus-bar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.plan-village { border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; margin: 6px 0; display: flex; flex-direction: column; gap: 6px; }
+.plan-village-text { font-family: var(--font-story); }
+.plan-shops { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.plan-shop { font-weight: normal; padding: 3px 8px; border-radius: 12px; }
+.plan-shop.is-open { background: rgba(90, 160, 90, .25); color: var(--text); border: 1px solid var(--good); }
+.plan-shop.is-closed { background: rgba(160, 90, 90, .18); color: var(--text); border: 1px solid var(--danger); }
+.plan-enemy { margin-top: 6px; padding: 6px 8px; border-left: 2px solid var(--danger); background: var(--bg-2); border-radius: 4px; display: flex; flex-direction: column; gap: 2px; }
+.plan-action-edit { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
