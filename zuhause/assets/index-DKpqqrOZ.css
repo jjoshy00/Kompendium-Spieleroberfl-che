@@ -2018,6 +2018,26 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .shop-filter-bar select { width: auto; flex: 0 1 auto; max-width: 100%; }
 .modal.village-delete { max-width: 560px; }
 .modal.village-delete .modal-actions { flex-wrap: wrap; }
+
+/* Verkäuferbilder im Shop-Editor: wählen, hochladen, löschen */
+.shop-image-picker { border: 2px dashed var(--border); border-radius: 8px; padding: 8px; display: grid; gap: 6px; }
+.shop-image-picker.drag-over { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.shop-image-picker .image-choice { width: 72px; height: 108px; }
+.image-choice-wrap { position: relative; }
+.image-choice-delete { position: absolute; top: -6px; right: -6px; width: 22px; height: 22px; padding: 0; border-radius: 50%; line-height: 1; font-size: 15px;
+  background: #8b2b2b; color: #fff; border: 1px solid #fff; opacity: 0.85; }
+.image-choice-delete:hover { opacity: 1; }
+.image-upload { display: flex; flex-direction: column; gap: 4px; font-size: 12px; text-align: center; color: var(--text); }
+.image-upload-plus { font-size: 26px; line-height: 1; }
+.shop-image-drop { font-size: 13px; color: var(--muted); }
+.link-button { background: none; border: none; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; font: inherit; }
+
+/* Auslage: Katalog durchblättern */
+.shop-catalog-browser { display: grid; gap: 8px; max-height: 90vh; overflow: auto; }
+.shop-catalog-items { max-height: none; }
+.shop-catalog-items .template-choice { position: relative; }
+.shop-catalog-items .template-choice.chosen { border-color: var(--accent); }
+.shop-catalog-check { margin-left: auto; color: var(--accent); font-weight: bold; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
