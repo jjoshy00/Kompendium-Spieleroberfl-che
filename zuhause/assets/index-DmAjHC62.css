@@ -2146,6 +2146,8 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .comic-thumb-nr { position: absolute; top: 4px; left: 4px; background: rgba(0,0,0,.7); color: #fff; font-size: 12px; border-radius: 4px; padding: 0 5px; }
 .comic-thumb-actions { display: flex; gap: 2px; justify-content: center; }
 .comic-thumb-actions button { padding: 1px 6px; }
+.player-menu-intros { display: grid; gap: 8px; margin: 0 0 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.player-menu-intros .comic-button { margin: 0; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
