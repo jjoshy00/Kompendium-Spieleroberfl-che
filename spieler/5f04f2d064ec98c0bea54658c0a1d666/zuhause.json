@@ -180,7 +180,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:10:25.141Z",
+   "geaendert": "2026-12-16T20:10:45.271Z",
    "campaignId": 1,
    "skill": {
     "str": 2,
@@ -189,7 +189,8 @@
    },
    "race": "wichtel",
    "kauf": {
-    "405:1586": 1
+    "405:1586": 1,
+    "405:1601": 1
    },
    "anlegen": [
     {
@@ -197,8 +198,8 @@
      "slot": "main"
     },
     {
-     "templateId": 1606,
-     "slot": "off"
+     "templateId": 1601,
+     "slot": "torso"
     }
    ]
   }
