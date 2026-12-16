@@ -9,7 +9,8 @@
    "abilityIds": [
     7,
     12,
-    4
+    4,
+    14
    ],
    "portrait": {
     "parts": {
@@ -37,7 +38,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:49:24.664Z",
+   "geaendert": "2026-12-16T20:49:38.749Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
