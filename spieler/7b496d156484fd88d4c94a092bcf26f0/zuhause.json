@@ -6,7 +6,9 @@
    "key": "5yf5ypst",
    "name": "Oma Hilde",
    "classId": 2,
-   "abilityIds": [],
+   "abilityIds": [
+    7
+   ],
    "portrait": {
     "parts": {
      "ohren": "steil.png",
@@ -33,7 +35,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:48:23.643Z",
+   "geaendert": "2026-12-16T20:49:15.797Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
