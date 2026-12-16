@@ -39,7 +39,8 @@
     },
     "race": "wichtel"
    },
-   "geaendert": "2026-12-09T09:40:55.847Z"
+   "geaendert": "2026-12-09T09:40:55.847Z",
+   "entwurf": true
   },
   {
    "key": "q8lcwox5",
@@ -78,7 +79,7 @@
     },
     "race": "wichtel"
    },
-   "entwurf": false,
+   "entwurf": true,
    "geaendert": "2026-12-09T18:36:47.320Z",
    "campaignId": 1,
    "skill": {
