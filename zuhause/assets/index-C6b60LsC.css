@@ -1888,6 +1888,8 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .dice-calc .calc-term { display: inline-block; padding: 0 .1em; border-radius: 6px; transition: color .25s, background-color .25s; }
 .dice-calc .calc-term.attr:not(.known) { color: #9fd3ff; }
 .dice-calc .calc-term.dice:not(.known) { color: #ffd27a; }
+.dice-calc .calc-term.bonus { color: #8ef0a0; background: rgba(60, 170, 90, .25); }
+.dice-calc .calc-term.bonus.known { color: #b9ffc6; }
 .dice-calc .calc-term.known { color: #fff; animation: calc-pop .35s cubic-bezier(.3, 1.6, .5, 1); }
 .dice-calc .calc-sum { color: #c9b48a; white-space: pre; }
 .dice-calc .calc-sum.visible { color: #ffe9a8; }
@@ -2242,6 +2244,28 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .armor-value { font: 700 1.5rem/1.1 Georgia, serif; }
 .armor-calc { font-size: .75rem; color: var(--muted); }
 @media print { .armor-tile { border-color: #999 !important; background: #fff !important; } .armor-label, .armor-calc { color: #444 !important; } .armor-value { color: #000 !important; } }
+
+/* Duell-Hervorhebung (16.12.2026): Handelnder und Getroffene treten kurz nach vorn, die übrigen treten zurück */
+.combat-strip .combatant { transition: scale .25s ease, opacity .25s ease, filter .25s ease; }
+.combat-strip-wrap.spotting .combatant:not(.spot) { opacity: .55; filter: saturate(.6); }
+.combat-strip .combatant.spot { scale: 1.08; z-index: 2; }
+.combat-strip .combatant.spot:not(.striking) { box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.combat-strip { padding-top: .55rem; }
+/* Inventar im Kampf */
+.combat-inventory { max-width: 720px; }
+.combat-inv-slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--tile) + 8px), 1fr)); gap: .4rem; margin-bottom: .6rem; }
+.combat-inv-slot { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.combat-inv-slot .small-text { font-size: .7rem; text-align: center; }
+.confirm-modal { max-width: 420px; }
+.modal-actions.wrap { flex-wrap: wrap; }
+/* Fähigkeitswahl: ganze Karte antippbar (16.12.2026) */
+button.practice-ability { text-align: left; color: inherit; font: inherit; cursor: pointer; width: 100%; align-items: stretch; }
+button.practice-ability:hover:not(:disabled) { border-color: var(--accent, #c9a04a); }
+button.practice-ability:disabled { cursor: default; }
+.practice-ability-head { display: flex; align-items: center; gap: .45rem; }
+.practice-ability-head .ability-thumb-img, .ability-choice-head .ability-thumb-img { width: 38px; height: 38px; flex: none; border-radius: 6px; }
+.ability-prep { font-size: .8rem; color: #8b6ad6; }
+.practice-ability.needs-prep, .ability-choice.needs-prep { border-style: dashed; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
