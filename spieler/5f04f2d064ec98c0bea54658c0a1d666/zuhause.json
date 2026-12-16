@@ -180,14 +180,23 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:09:07.592Z",
+   "geaendert": "2026-12-16T20:10:08.918Z",
    "campaignId": 1,
    "skill": {
     "str": 2,
     "dex": 2,
     "con": 1
    },
-   "race": "wichtel"
+   "race": "wichtel",
+   "kauf": {
+    "405:1586": 1
+   },
+   "anlegen": [
+    {
+     "templateId": 1586,
+     "slot": "main"
+    }
+   ]
   }
  ]
 }
