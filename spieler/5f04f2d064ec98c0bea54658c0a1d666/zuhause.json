@@ -56,10 +56,12 @@
    "abilityIds": [
     7,
     4,
-    10,
     8,
     11,
-    3
+    3,
+    13,
+    14,
+    12
    ],
    "portrait": {
     "parts": {
@@ -86,7 +88,7 @@
     },
     "race": "wichtel"
    },
-   "geaendert": "2026-12-16T13:20:04.140Z",
+   "geaendert": "2026-12-16T17:41:29.513Z",
    "entwurf": true,
    "campaignId": 1,
    "kauf": {
