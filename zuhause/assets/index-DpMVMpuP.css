@@ -1823,7 +1823,8 @@ label.practice-own-dice .muted { font-weight: normal; }
 
 .dice-show {
   position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center;
-  background: radial-gradient(ellipse at center, rgba(20, 12, 4, 0.55), rgba(0, 0, 0, 0.78));
+  background: radial-gradient(ellipse at center, rgba(20, 12, 4, 0.72), rgba(0, 0, 0, 0.88));
+  backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
   animation: dice-fade 0.18s ease-out; cursor: pointer; padding: 16px;
 }
 .dice-show.entry { cursor: default; }
@@ -1831,6 +1832,8 @@ label.practice-own-dice .muted { font-weight: normal; }
 .dice-show-box {
   display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 420px; width: 100%;
   color: #f3e6c4; text-align: center;
+  /* Eigene dunkle Fläche, damit nichts vom Hintergrund durchscheint (Wunsch vom 16.12.2026: Gegnernamen bei der Initiative unlesbar). */
+  background: rgba(24, 16, 8, 0.94); border: 2px solid #7a5a2a; border-radius: 12px; padding: 16px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
 }
 .dice-show.entry .dice-show-box { background: rgba(30, 20, 10, 0.92); border: 2px solid #b88a3a; border-radius: 12px; padding: 18px; box-shadow: 0 0 30px rgba(0, 0, 0, 0.6); }
 .dice-show-label { font: 700 1.15rem var(--font-title, Georgia), serif; text-shadow: 0 2px 4px #000; }
@@ -1912,13 +1915,16 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 @media (prefers-reduced-motion: reduce) { .combatant[class*="glow-"] { animation-duration: 0.01s; } }
 
 /* Gegnerwürfe: gleicher Stil, kürzer, kleiner, rot getönt und mit weniger Abdunklung */
-.dice-show.quick { background: radial-gradient(ellipse at center, rgba(60, 8, 4, 0.45), rgba(0, 0, 0, 0.55)); }
+.dice-show.quick { background: radial-gradient(ellipse at center, rgba(60, 8, 4, 0.7), rgba(0, 0, 0, 0.85)); }
+.dice-show.quick .dice-show-box { border-color: #8a2a20; }
 .dice-show.quick .dice-show-box { transform: scale(0.85); }
 .dice-show.quick .dice-show-label { color: #ffb4a8; }
 .dice-show.quick .die-body { stroke: #d0302a; fill: #2a120c; filter: drop-shadow(0 0 6px rgba(208, 48, 42, 0.5)); }
 .dice-show.quick .dice-total { font-size: 2rem; }
 .die-named { display: flex; flex-direction: column; align-items: center; gap: 2px; max-width: 86px; }
-.die-name { font-size: 0.72rem; line-height: 1.1; color: #f3e6c4; text-align: center; text-shadow: 0 1px 2px #000; }
+.die-name { font-size: 0.72rem; line-height: 1.15; color: #f3e6c4; text-align: center; text-shadow: 0 1px 2px #000;
+  background: rgba(0, 0, 0, 0.6); border-radius: 4px; padding: 1px 4px; overflow-wrap: anywhere; }
+.dice-show.quick .dice-row:has(.die-named) { gap: 10px 8px; }
 .dice-show.quick .dice-row { flex-wrap: wrap; justify-content: center; }
 .dice-never { margin-top: 6px; opacity: 0.85; }
 
@@ -2266,6 +2272,9 @@ button.practice-ability:disabled { cursor: default; }
 .practice-ability-head .ability-thumb-img, .ability-choice-head .ability-thumb-img { width: 38px; height: 38px; flex: none; border-radius: 6px; }
 .ability-prep { font-size: .8rem; color: #8b6ad6; }
 .practice-ability.needs-prep, .ability-choice.needs-prep { border-style: dashed; }
+/* Startladen: Reiter „Verkaufen“ (16.12.2026) */
+.starter-sell { display: flex; flex-direction: column; gap: .35em; }
+.starter-sell > button { width: 100%; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
