@@ -7,7 +7,8 @@
    "name": "Oma Hilde",
    "classId": 2,
    "abilityIds": [
-    7
+    7,
+    12
    ],
    "portrait": {
     "parts": {
@@ -35,7 +36,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:49:15.797Z",
+   "geaendert": "2026-12-16T20:49:19.274Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
