@@ -120,6 +120,23 @@
      "slot": "acc1"
     }
    ]
+  },
+  {
+   "key": "waasilk6",
+   "name": "Dummi",
+   "classId": 7,
+   "abilityIds": [
+    68,
+    71,
+    73,
+    74,
+    75,
+    79
+   ],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-16T17:50:51.057Z",
+   "campaignId": 1
   }
  ]
 }
