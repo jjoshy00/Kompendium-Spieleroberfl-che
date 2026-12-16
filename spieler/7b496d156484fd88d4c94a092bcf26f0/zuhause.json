@@ -11,7 +11,8 @@
     12,
     4,
     14,
-    13
+    13,
+    16
    ],
    "portrait": {
     "parts": {
@@ -39,7 +40,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:49:47.487Z",
+   "geaendert": "2026-12-16T20:49:56.253Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
