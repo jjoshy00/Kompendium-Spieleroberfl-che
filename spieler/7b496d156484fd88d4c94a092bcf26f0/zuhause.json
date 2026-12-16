@@ -7,10 +7,35 @@
    "name": "Oma Hilde",
    "classId": 2,
    "abilityIds": [],
-   "portrait": null,
+   "portrait": {
+    "parts": {
+     "ohren": "steil.png",
+     "basis": "rund.png",
+     "kleidung": "kittel.png",
+     "augen": "wimpern.png",
+     "augenbrauen": "fein.png",
+     "extras": "wangenroete.png",
+     "mund": "lachend.png",
+     "bart": null,
+     "nase": "stups.png",
+     "haare": "dutt.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#dfa885",
+     "kleidung": "#7a1c1c",
+     "augen": "#4f7a3a",
+     "mund": "#7a4a3c",
+     "haare": "#d0d0d0",
+     "augenbrauen": "#d0d0d0",
+     "bart": "#f4f4f4"
+    },
+    "race": "wichtel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-16T20:38:43.037Z",
-   "campaignId": 1
+   "geaendert": "2026-12-16T20:40:27.917Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
