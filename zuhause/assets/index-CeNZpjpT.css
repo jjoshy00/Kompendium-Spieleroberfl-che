@@ -2199,6 +2199,18 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .mech-editor .row-actions input, .mech-editor .row-actions select { min-width: 0; flex: 1 1 70px; }
 .effect-rating { background: var(--panel-2, rgba(0,0,0,.04)); border-radius: 6px; padding: 6px 10px; }
 .effect-rating ul { margin: 4px 0 0 18px; padding: 0; }
+
+/* Kampf: Aktionsmenü, Zug-Anzeige (Ä-04, Ä-08) */
+.turn-banner { margin: .3rem 0 .5rem; padding: .45rem .7rem; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--border); }
+.turn-banner.mine { background: var(--accent); color: #1b1208; font-weight: bold; font-size: 1.05rem; text-align: center; animation: turn-pulse 1.6s ease-in-out infinite; }
+@keyframes turn-pulse { 0%, 100% { box-shadow: 0 0 0 0 #d9a44100; } 50% { box-shadow: 0 0 14px 2px #d9a441aa; } }
+.combatant.turn { border-width: 3px; box-shadow: 0 0 14px #d9a441cc; transform: translateY(-2px); }
+.turn-flag { align-self: center; font-size: .7rem; font-weight: bold; text-transform: uppercase; letter-spacing: .04em; background: var(--accent); color: #1b1208; border-radius: 999px; padding: 0 .5rem; }
+.end-turn-button { background: var(--accent); color: #1b1208; font-weight: bold; padding: .35rem .9rem; border-radius: 8px; }
+.action-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+.item-menu .equip-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .5rem; }
+.item-menu .equip-lists > div { display: flex; flex-direction: column; gap: .3rem; align-items: stretch; }
+.free-action .free-changes input { width: 5rem; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
