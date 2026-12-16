@@ -1900,6 +1900,7 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .combatant.glow-epic { --glow: #f2c14e; }
 .combatant.glow-mana { --glow: #8a7cff; }
 .combatant.glow-marker { --glow: #ffd970; }
+.combatant.glow-passive { --glow: #ff9d3c; }
 @keyframes buff-glow { 0% { box-shadow: inset 0 0 0 transparent, 0 0 0 transparent; } 35% { box-shadow: inset 0 0 22px var(--glow), 0 0 22px var(--glow); } 100% { box-shadow: inset 0 0 10px var(--glow), 0 0 8px var(--glow); } }
 .hit-float.buff { font-size: 1.15rem; white-space: nowrap; }
 .hit-float.buff.armor { color: #e4e9f0; }
@@ -2217,6 +2218,18 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .item-menu .equip-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .5rem; }
 .item-menu .equip-lists > div { display: flex; flex-direction: column; gap: .3rem; align-items: stretch; }
 .free-action .free-changes input { width: 5rem; }
+
+/* Leiste der Kampfteilnehmer: Hinweis, dass es seitlich weitergeht */
+.combat-strip-wrap { position: relative; }
+.combat-strip-wrap.more-right .combat-strip { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 46px), #0000); mask-image: linear-gradient(to right, #000 calc(100% - 46px), #0000); }
+.combat-strip-wrap.more-left .combat-strip { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 46px), #0000); mask-image: linear-gradient(to left, #000 calc(100% - 46px), #0000); }
+.combat-strip-wrap.more-left.more-right .combat-strip { -webkit-mask-image: linear-gradient(to right, #0000, #000 46px, #000 calc(100% - 46px), #0000); mask-image: linear-gradient(to right, #0000, #000 46px, #000 calc(100% - 46px), #0000); }
+.strip-more { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; padding: .35em .6em; font-size: .85rem; font-weight: bold; border-radius: 99px;
+  background: var(--accent); color: #1b1208; border: 2px solid #0008; box-shadow: 0 2px 8px #0008; }
+.strip-more.right { right: 2px; animation: strip-nudge 1.6s ease-in-out infinite; }
+.strip-more.left { left: 2px; }
+@keyframes strip-nudge { 0%, 100% { transform: translate(0, -50%); } 50% { transform: translate(-5px, -50%); } }
+.hit-float.buff.passive { color: #ffb36b; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
