@@ -2169,6 +2169,8 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 .starter-basket .starter-row .item-icon { width: 34px; height: 34px; }
 @media (max-width: 520px) { .starter-bar { top: -.4rem; margin: -.4rem -.4rem .6rem; padding: .5rem .6rem; } }
 .starter-basket .muted { color: #6b5238; }
+.starter-return { margin-left: auto; padding: .2em .6em; border-radius: 6px; background: #7a4b22; color: #fff; font-size: .85em; white-space: nowrap; }
+.starter-return[aria-disabled=true] { opacity: .5; }
 @media (max-width: 760px) { .starter-screen .shop-keeper.no-keeper { display: none; } }
 
 /* Lange Währungsnamen (z. B. „Wunschfunken“): Preis bleibt in der Karte und bricht um. */
@@ -2182,6 +2184,10 @@ button.end-turn-big { font-size: 1.05rem; padding: .5rem 1.2rem; font-weight: 70
 /* Item-Karten durchblättern (CardFlip) */
 .card-flip { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px; touch-action: pan-y; }
 .card-flip-body { min-width: 0; }
+.card-flip-body.slide-left { animation: card-slide-left 0.18s ease-out; }
+.card-flip-body.slide-right { animation: card-slide-right 0.18s ease-out; }
+@keyframes card-slide-left { from { transform: translateX(28px); opacity: 0.4; } to { transform: none; opacity: 1; } }
+@keyframes card-slide-right { from { transform: translateX(-28px); opacity: 0.4; } to { transform: none; opacity: 1; } }
 .card-flip-arrow { width: 34px; height: 56px; padding: 0; font-size: 1.8rem; line-height: 1; border-radius: 8px; background: rgba(0,0,0,0.25); color: #fff; border: none; }
 .card-flip-arrow:disabled { opacity: 0.15; }
 .card-flip-pos { grid-column: 1 / -1; text-align: center; }
