@@ -160,9 +160,12 @@
     "build": "mittel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-16T17:52:22.839Z",
+   "geaendert": "2026-12-16T18:13:08.769Z",
    "campaignId": 1,
-   "race": "wichtel"
+   "race": "wichtel",
+   "skill": {
+    "str": 2
+   }
   }
  ]
 }
