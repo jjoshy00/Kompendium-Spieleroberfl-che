@@ -1,5 +1,6 @@
 {
  "v": 1,
+ "charaktere": {},
  "neu": [
   {
    "key": "5yf5ypst",
@@ -61,6 +62,16 @@
     "405:1568": 1,
     "405:1599": 1
    }
+  },
+  {
+   "key": "3cbp5r6n",
+   "name": "Unbenannter Charakter",
+   "classId": null,
+   "abilityIds": [],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-17T18:39:44.448Z",
+   "campaignId": 1
   }
  ]
 }
