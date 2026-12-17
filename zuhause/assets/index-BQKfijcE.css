@@ -2288,21 +2288,33 @@ button.practice-ability:disabled { cursor: default; }
 .house3d-builder.full { position: fixed; inset: 0; z-index: 900; background: var(--bg); padding: 8px 10px; overflow: hidden; }
 .house3d-topbar { align-items: center; flex-wrap: wrap; }
 .house3d-topbar .spacer { flex: 1; }
-.house3d-builder-body { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 10px; align-items: stretch; }
-.house3d-builder.full .house3d-builder-body { flex: 1; min-height: 0; }
-@media (max-width: 1000px) { .house3d-builder-body { grid-template-columns: minmax(0, 1fr); } .house3d-builder.full { overflow: auto; } .house3d-builder.full .house3d-builder-body { flex: none; } }
-.house3d-builder-edit, .house3d-edit-col { display: flex; flex-direction: column; min-height: 0; gap: 6px; }
-.house3d-builder-edit { min-width: 0; }
-.house3d-edit-col { flex: 1; }
-.house3d-viewport { position: relative; height: 60vh; min-height: 300px; border-radius: 6px; background: #6f8f4a; overflow: hidden; }
-.house3d-builder.full .house3d-viewport { flex: 1; height: auto; }
-.house3d-viewport > svg { display: block; position: absolute; inset: 0; touch-action: none; user-select: none; }
-.house3d-floor { cursor: crosshair; }
-.house3d-floor.panning, .house3d-floor:active.panning { cursor: grabbing; }
-.house3d-floor .grid { stroke: rgba(0, 0, 0, 0.22); stroke-width: 1; fill: none; }
-.house3d-floor .cell.on { fill: #d9b45a; stroke: #6b4a1e; stroke-width: 1; }
-.house3d-floor .cell.bad { fill: #c0392b; }
-.house3d-floor-label { fill: rgba(255, 255, 255, 0.8); font-size: 12px; pointer-events: none; }
+.house3d-editor { display: flex; flex-direction: column; gap: 6px; min-height: 0; }
+.house3d-builder.full .house3d-editor { flex: 1; }
+.house3d-edit-tools { align-items: center; flex-wrap: wrap; }
+.house3d-edit-tools .spacer { flex: 1; }
+.house3d-stage { position: relative; height: 62vh; min-height: 320px; border-radius: 6px; background: #6f8f4a; overflow: hidden; touch-action: none; user-select: none; }
+.house3d-builder.full .house3d-stage { flex: 1; height: auto; }
+.house3d-stage > svg { display: block; position: absolute; inset: 0; }
+.house3d-ground { pointer-events: none; }
+.house3d-ground .grid { fill: none; }
+.house3d-ground .grid.minor { stroke: rgba(0, 0, 0, 0.09); stroke-width: 1; }
+.house3d-ground .grid.major { stroke: rgba(0, 0, 0, 0.25); stroke-width: 1; }
+.house3d-ground .grid.front { stroke: rgba(255, 255, 255, 0.35); stroke-width: 2; }
+.house3d-stage-img { position: absolute; pointer-events: none; transition: opacity 0.15s; }
+.house3d-stage-img.stale { opacity: 0.4; }
+.house3d-overlay { cursor: grab; touch-action: none; }
+.house3d-stage.placing .house3d-overlay { cursor: copy; }
+.house3d-overlay .part-hover { fill: rgba(255, 255, 255, 0.12); stroke: rgba(255, 255, 255, 0.85); stroke-width: 1.5; pointer-events: none; }
+.house3d-overlay .part-sel { fill: rgba(60, 140, 255, 0.18); stroke: #1e6fff; stroke-width: 2; pointer-events: none; }
+.house3d-overlay .part-ghost { fill: rgba(255, 255, 255, 0.35); stroke: #fff; stroke-width: 1.5; stroke-dasharray: 4 3; pointer-events: none; }
+.house3d-empty { position: absolute; left: 50%; top: 45%; transform: translate(-50%, -50%); background: rgba(20, 15, 10, 0.6); color: #fff; padding: 8px 14px; border-radius: 6px; pointer-events: none; text-align: center; max-width: 80%; }
+.house3d-busy { position: absolute; right: 8px; top: 8px; background: rgba(20, 15, 10, 0.6); color: #fff; padding: 2px 8px; border-radius: 6px; font-size: 0.8em; pointer-events: none; }
+.house3d-viewctl { position: absolute; left: 8px; bottom: 8px; display: flex; gap: 6px; align-items: center; background: rgba(20, 15, 10, 0.65); padding: 4px 8px; border-radius: 6px; color: #fff; font-size: 0.85em; z-index: 2; }
+.house3d-viewctl button { min-width: 30px; padding: 2px 6px; }
+.house3d-viewctl label { display: flex; flex-direction: row; align-items: center; gap: 4px; margin: 0; white-space: nowrap; color: #fff; }
+.house3d-viewctl input[type=range] { width: 90px; }
+.house3d-grab-hint { position: fixed; left: 50%; bottom: 220px; transform: translateX(-50%); background: rgba(20, 15, 10, 0.75); color: #fff; padding: 4px 12px; border-radius: 6px; pointer-events: none; z-index: 950; }
+.house3d-tile { touch-action: none; user-select: none; }
 .house3d-arrow { cursor: pointer; }
 .house3d-arrow circle { fill: rgba(255, 255, 255, 0.85); stroke: #1e6fff; stroke-width: 1.5; }
 .house3d-arrow path { fill: #1e6fff; }
@@ -2311,20 +2323,6 @@ button.practice-ability:disabled { cursor: default; }
 .house3d-zoom { position: absolute; right: 8px; bottom: 8px; display: flex; gap: 4px; align-items: center; background: rgba(20, 15, 10, 0.65); padding: 4px 6px; border-radius: 6px; color: #fff; font-size: 0.85em; z-index: 2; }
 .house3d-zoom button { min-width: 30px; padding: 2px 6px; }
 .house3d-status { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); background: rgba(20, 15, 10, 0.7); color: #fff; padding: 3px 10px; border-radius: 6px; font-size: 0.9em; pointer-events: none; }
-.house3d-plan { cursor: grab; }
-.house3d-plan.placing { cursor: copy; }
-.house3d-plan .grid { fill: none; }
-.house3d-plan .grid.minor { stroke: rgba(0, 0, 0, 0.1); stroke-width: 1; }
-.house3d-plan .grid.major { stroke: rgba(0, 0, 0, 0.3); stroke-width: 1; }
-.house3d-plan .part { cursor: move; }
-.house3d-plan .part polygon { stroke: rgba(40, 20, 5, 0.7); stroke-width: 1; }
-.house3d-plan .part.wall polygon { fill: rgba(140, 80, 35, 0.75); }
-.house3d-plan .part.roof polygon { fill: rgba(225, 185, 80, 0.55); }
-.house3d-plan .part.window polygon { fill: rgba(120, 170, 220, 0.8); }
-.house3d-plan .part.model polygon { fill: rgba(170, 110, 200, 0.7); }
-.house3d-plan .part .dot { fill: rgba(40, 20, 5, 0.8); }
-.house3d-plan .part-sel { fill: rgba(60, 140, 255, 0.25); stroke: #1e6fff; stroke-width: 2; pointer-events: none; }
-.house3d-plan .part-ghost { fill: rgba(255, 255, 255, 0.35); stroke: #fff; stroke-width: 1.5; stroke-dasharray: 4 3; pointer-events: none; }
 .house3d-inspector.floating { position: absolute; left: 8px; top: 8px; width: 230px; max-height: calc(100% - 16px); overflow: auto; background: rgba(30, 24, 18, 0.88); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 8px; z-index: 2; }
 .house3d-inspector h4 { margin: 0 0 6px; word-break: break-all; }
 .house3d-inspector p { margin: 0 0 4px; }
@@ -2348,11 +2346,6 @@ button.practice-ability:disabled { cursor: default; }
 .house3d-thumb { flex: 1; width: 100%; min-height: 0; display: flex; align-items: center; justify-content: center; background: #7d9a55; border-radius: 4px; overflow: hidden; }
 .house3d-thumb .house3d-holder { min-width: 0; min-height: 0; width: 100%; height: 100%; font-size: 0.8em; }
 .house3d-thumb canvas.house3d-canvas { width: auto !important; height: auto !important; max-width: 92%; max-height: 92%; }
-.house3d-builder-preview { display: flex; flex-direction: column; min-height: 0; min-width: 0; }
-.house3d-preview-stage { position: relative; flex: 1; min-height: 320px; display: flex; }
-.house3d-preview-stage .house3d-big { flex: 1; max-height: none; height: 60vh; }
-.house3d-builder.full .house3d-preview-stage .house3d-big { height: auto; }
-.house3d-zoomer { transform-origin: top center; }
 .house3d-level { display: inline-flex; margin-left: 6px; }
 .house3d-model-row { display: flex; gap: 2px; }
 .house3d-model-row button:first-child { flex: 1; }
@@ -2363,7 +2356,6 @@ button.practice-ability:disabled { cursor: default; }
 .model-ruler-slider { display: block; margin-top: 6px; }
 .model-ruler-slider input { width: 100%; }
 .model-upload input[type=color] { width: 100%; height: 34px; padding: 2px; }
-.house3d-zoomer .house3d-canvas { max-width: none; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
