@@ -2282,6 +2282,50 @@ button.practice-ability:disabled { cursor: default; }
 .house3d-canvas { display: block; max-width: 100%; height: auto; }
 .house3d-big { cursor: grab; touch-action: none; user-select: none; }
 .house3d-big:active { cursor: grabbing; }
+
+/* Freies Bauen von 3D-Häusern (House3DBuilder.tsx) */
+.house3d-builder-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 14px; margin-top: 10px; align-items: start; }
+@media (max-width: 1100px) { .house3d-builder-body { grid-template-columns: minmax(0, 1fr); } }
+.house3d-floor { display: block; max-width: 100%; background: #6f8f4a; border-radius: 6px; touch-action: none; user-select: none; }
+.house3d-floor .cell { fill: rgba(255, 255, 255, 0.05); stroke: rgba(0, 0, 0, 0.25); stroke-width: 1; cursor: crosshair; }
+.house3d-floor .cell.on { fill: #d9b45a; stroke: #6b4a1e; }
+.house3d-floor .cell.bad { fill: #c0392b; }
+.house3d-floor-label { fill: rgba(255, 255, 255, 0.8); font-size: 12px; pointer-events: none; }
+.house3d-parts-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 10px; align-items: start; }
+.house3d-side { display: flex; flex-direction: column; gap: 10px; }
+.house3d-builder.teile .house3d-builder-body { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+@media (max-width: 800px) { .house3d-parts-layout { grid-template-columns: minmax(0, 1fr); } }
+.house3d-palette { max-height: 45vh; overflow: auto; font-size: 0.85em; }
+.house3d-palette details { margin-bottom: 4px; }
+.house3d-palette summary { cursor: pointer; font-weight: bold; }
+.house3d-palette button { display: block; width: 100%; text-align: left; padding: 2px 6px; margin: 1px 0; font-size: 0.95em; }
+.house3d-palette button.active { background: var(--accent, #b5651d); color: #fff; }
+.house3d-plan-wrap { overflow: auto; max-height: 70vh; border-radius: 6px; background: #6f8f4a; }
+.house3d-plan { display: block; touch-action: none; user-select: none; cursor: default; }
+.house3d-plan.placing { cursor: copy; }
+.house3d-plan line.minor { stroke: rgba(0, 0, 0, 0.12); stroke-width: 1; }
+.house3d-plan line.major { stroke: rgba(0, 0, 0, 0.3); stroke-width: 1; }
+.house3d-plan .part polygon { stroke: rgba(40, 20, 5, 0.7); stroke-width: 1; }
+.house3d-plan .part.wall polygon { fill: rgba(140, 80, 35, 0.75); }
+.house3d-plan .part.roof polygon { fill: rgba(225, 185, 80, 0.55); }
+.house3d-plan .part.window polygon { fill: rgba(120, 170, 220, 0.8); }
+.house3d-plan .part .dot { fill: rgba(40, 20, 5, 0.8); }
+.house3d-plan .part-sel { fill: rgba(60, 140, 255, 0.25); stroke: #1e6fff; stroke-width: 2; pointer-events: none; }
+.house3d-inspector label { display: block; margin-bottom: 6px; font-size: 0.9em; }
+.house3d-inspector input[type=number] { width: 80px; }
+.house3d-inspector h4 { margin: 0 0 6px; word-break: break-all; }
+.house3d-actions { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+.house3d-builder-preview .house3d-big { min-height: 320px; }
+.house3d-level { display: inline-flex; margin-left: 6px; }
+.house3d-model-row { display: flex; gap: 2px; }
+.house3d-model-row button:first-child { flex: 1; }
+.house3d-model-row button.icon { width: auto; padding: 0 6px; }
+.modal.model-upload { max-width: 720px; }
+.model-ruler { margin-top: 8px; }
+.model-ruler canvas { display: block; border-radius: 6px; }
+.model-ruler-slider { display: block; margin-top: 6px; }
+.model-ruler-slider input { width: 100%; }
+.model-upload input[type=color] { width: 100%; height: 34px; padding: 2px; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
