@@ -2,67 +2,6 @@
  "v": 1,
  "neu": [
   {
-   "key": "5yf5ypst",
-   "name": "Oma Hilde",
-   "classId": 2,
-   "abilityIds": [
-    7,
-    12,
-    4,
-    14,
-    13,
-    16
-   ],
-   "portrait": {
-    "parts": {
-     "ohren": "steil.png",
-     "basis": "rund.png",
-     "kleidung": "kittel.png",
-     "augen": "wimpern.png",
-     "augenbrauen": "fein.png",
-     "extras": "wangenroete.png",
-     "mund": "lachend.png",
-     "bart": null,
-     "nase": "stups.png",
-     "haare": "dutt.png",
-     "kopfbedeckung": null
-    },
-    "colors": {
-     "basis": "#dfa885",
-     "kleidung": "#7a1c1c",
-     "augen": "#4f7a3a",
-     "mund": "#7a4a3c",
-     "haare": "#d0d0d0",
-     "augenbrauen": "#d0d0d0",
-     "bart": "#f4f4f4"
-    },
-    "race": "wichtel"
-   },
-   "entwurf": false,
-   "geaendert": "2026-12-16T20:50:16.392Z",
-   "campaignId": 1,
-   "race": "wichtel",
-   "skill": {
-    "int": 2,
-    "wis": 1,
-    "cha": 2
-   },
-   "anlegen": [
-    {
-     "templateId": 1599,
-     "slot": "head"
-    },
-    {
-     "templateId": 1568,
-     "slot": "main"
-    }
-   ],
-   "kauf": {
-    "405:1568": 1,
-    "405:1599": 1
-   }
-  },
-  {
    "key": "3cbp5r6n",
    "name": "Unbenannter Charakter",
    "classId": null,
