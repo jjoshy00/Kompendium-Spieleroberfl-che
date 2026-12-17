@@ -1,6 +1,5 @@
 {
  "v": 1,
- "charaktere": {},
  "neu": [
   {
    "key": "5yf5ypst",
@@ -62,13 +61,6 @@
     "405:1568": 1,
     "405:1599": 1
    }
-  }
- ],
- "wuensche": [
-  {
-   "key": "c4ibsbov",
-   "text": "Hi :) \nKönnten wir für das Aussehen noch Fältchen oder so bekommen (für meine Oma Hilde)?",
-   "geaendert": "2026-12-16T20:54:16.418Z"
   }
  ]
 }
