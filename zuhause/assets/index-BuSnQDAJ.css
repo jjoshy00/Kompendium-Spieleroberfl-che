@@ -2417,6 +2417,35 @@ button.practice-ability:disabled { cursor: default; }
   .stealth-layout { grid-template-columns: minmax(0, 1fr); }
   .stealth-map-wrap { max-height: 60vh; }
 }
+.house3d-roof-fit { display: inline-flex; gap: 2px; align-items: center; }
+.house3d-roof-fit button { white-space: nowrap; }
+.house3d-status.roof-msg { top: 40px; max-width: 80%; white-space: normal; text-align: center; }
+
+/* Konten & Charaktere (18.12.2026) */
+.accounts-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.account-stat { background: var(--panel-2, rgba(255,255,255,0.05)); color: inherit; border: 1px solid var(--border, rgba(255,255,255,0.15)); border-radius: 8px; padding: 4px 10px; font-size: 0.9em; }
+.account-stat b { font-size: 1.15em; margin-right: 3px; }
+.account-stat.active { outline: 2px solid var(--accent, #d4a44a); }
+.accounts-filter { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.accounts-filter input[type=search] { flex: 1 1 220px; min-width: 0; }
+.accounts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 12px; align-items: start; }
+.account-card { margin: 0; }
+.account-head { display: flex; flex-direction: column; gap: 2px; margin-bottom: 6px; }
+.account-head h3 { margin: 0; display: flex; gap: 8px; align-items: center; }
+.account-chars { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.account-chars li { display: flex; gap: 8px; align-items: flex-start; }
+.account-char-text { display: flex; flex-direction: column; min-width: 0; }
+.account-char-text .link { text-align: left; font-weight: bold; padding: 0; }
+.account-status { flex: 0 0 auto; width: 9.5em; font-size: 0.78em; text-align: center; border-radius: 6px; padding: 2px 4px; }
+.account-status.status-draft, .account-stat.status-draft b { color: #e0b75a; }
+.account-status.status-draft { background: rgba(224, 183, 90, 0.16); }
+.account-status.status-waiting, .account-stat.status-waiting b { color: #ff8a65; }
+.account-status.status-waiting { background: rgba(255, 138, 101, 0.18); }
+.account-status.status-done, .account-stat.status-done b { color: #7fc77f; }
+.account-status.status-done { background: rgba(127, 199, 127, 0.14); }
+.account-home-change { color: #ff8a65; }
+@media (max-width: 600px) { .account-status { width: 7.5em; } }
+.account-card .link-button { text-align: left; font-weight: 600; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
