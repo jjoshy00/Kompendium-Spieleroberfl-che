@@ -2454,6 +2454,29 @@ button.practice-ability:disabled { cursor: default; }
 .house3d-heights { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
 .house3d-heights button { padding: 1px 6px; font-size: 0.85em; }
 .house3d-heights button.active { outline: 2px solid #3d8bff; }
+
+/* Ebenen im 3D-Baudesigner (18.12.2026) */
+.house3d-levelbar { position: absolute; right: 8px; top: 36px; display: flex; flex-direction: column; gap: 3px; background: rgba(20, 15, 10, 0.7); padding: 6px; border-radius: 6px; color: #fff; z-index: 2; max-width: 190px; font-size: 0.85em; }
+.house3d-levelbar > button { text-align: left; padding: 2px 8px; }
+.house3d-levelbar > button b { display: inline-block; min-width: 1.6em; text-align: right; margin-right: 4px; }
+.house3d-levelbar .segmented button { padding: 2px 5px; font-size: 0.9em; }
+.house3d-plate .plate { fill: rgba(140, 190, 255, 0.16); stroke: rgba(200, 225, 255, 0.7); stroke-width: 1.5; }
+.house3d-plate .grid.major { stroke: rgba(225, 238, 255, 0.6); } .house3d-plate .grid.minor { stroke: rgba(225, 238, 255, 0.22); }
+.house3d-levelbar > button:not(.active) { background: rgba(255, 255, 255, 0.08); color: #fff; border-color: transparent; }
+
+/* 3D-Baudesigner: Werkzeuge Raum ziehen, Boden, Wand streichen (18.12.2026) */
+.house3d-tool-row { align-items: center; }
+.house3d-tools button { white-space: nowrap; }
+.house3d-swatches { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.house3d-swatches button { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; }
+.house3d-swatches button.active { outline: 2px solid #3d8bff; }
+.house3d-swatches .swatch { width: 16px; height: 16px; border-radius: 3px; border: 1px solid rgba(0,0,0,0.35); display: inline-block; }
+.house3d-tool-hint { flex: 1 1 200px; }
+.house3d-stage.tool-raum .house3d-overlay, .house3d-stage.tool-boden .house3d-overlay { cursor: crosshair; }
+.house3d-stage.tool-streichen .house3d-overlay { cursor: cell; }
+.house3d-rect polygon { fill: rgba(61, 139, 255, 0.18); stroke: #3d8bff; stroke-width: 2; stroke-dasharray: 6 4; }
+.house3d-rect.boden polygon { fill: rgba(255, 214, 120, 0.25); stroke: #e0a530; }
+.house3d-rect text { font: bold 14px sans-serif; fill: #fff; paint-order: stroke; stroke: rgba(0,0,0,0.7); stroke-width: 3px; pointer-events: none; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
