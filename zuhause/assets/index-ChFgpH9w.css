@@ -830,6 +830,8 @@ body:has(.beamer.calibrated) .theme-deco { display: none; }
 .beamer-handles circle { fill: #4af; stroke: #fff; stroke-width: 3; cursor: grab; }
 .beamer-pattern { position: fixed; inset: 0; z-index: 40; background: #000; }
 .beamer-pattern.white { background: #fff; }
+.beamer-pattern.holes { background: #fff; }
+.beamer-pattern.holes span { background: #000; }
 .beamer-pattern span { position: absolute; background: #fff; border-radius: 50%; transform: translate(-50%, -50%); }
 /* Handy-Seite zum Justieren (/?justieren) */
 .calibrate { padding: .75rem; max-width: 640px; margin: 0 auto; display: grid; gap: .6rem; }
