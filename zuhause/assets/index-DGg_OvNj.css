@@ -806,6 +806,31 @@ button.plus { width: 1.9em; height: 1.9em; padding: 0; border-radius: 50%; line-
 .button-like { display: inline-block; text-align: center; cursor: pointer; padding: .3em .8em; border: 1px solid var(--border); border-radius: 6px; }
 .map-overlay { padding: 1rem; display: flex; align-items: center; justify-content: center; }
 .map-overlay .world-map { width: min(100%, 1300px); }
+/* Beamer-Seite (/?beamer): nur die Karte, möglichst groß */
+.beamer { padding: .5rem; min-height: 100vh; background: var(--bg, #1d150c); }
+.beamer-bar { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; padding-inline: 4rem; }
+.beamer-bar select { width: auto; }
+.beamer-open { margin-bottom: .5rem; }
+/* Deko des Event-Layouts würde mit auf den Tisch projiziert */
+body:has(.beamer.calibrated) .theme-deco { display: none; }
+.beamer.calibrated { padding: 0; background: #000; overflow: hidden; height: 100vh; }
+.beamer.calibrated .beamer-bar { position: fixed; top: 0; left: 0; z-index: 30; opacity: 0; transition: opacity .2s; padding: .4rem; background: rgba(0,0,0,.7); }
+.beamer.calibrated .beamer-bar:hover, .beamer.calibrated .beamer-bar:focus-within { opacity: 1; }
+.beamer-warp { position: fixed; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; background: #000; }
+.beamer-grid { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(0,0,0,.35) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.35) 1px, transparent 1px); }
+.beamer-handles { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 25; }
+.beamer-handles circle { fill: #4af; stroke: #fff; stroke-width: 3; cursor: grab; }
+.beamer-pattern { position: fixed; inset: 0; z-index: 40; background: #000; }
+.beamer-pattern.white { background: #fff; }
+.beamer-pattern span { position: absolute; background: #fff; border-radius: 50%; transform: translate(-50%, -50%); }
+/* Handy-Seite zum Justieren (/?justieren) */
+.calibrate { padding: .75rem; max-width: 640px; margin: 0 auto; display: grid; gap: .6rem; }
+.calibrate-video, .calibrate-photo canvas { width: 100%; border-radius: 6px; background: #000; }
+.calibrate-photo { position: relative; }
+.calibrate-photo svg { position: absolute; left: 0; top: 0; width: 100%; height: auto; aspect-ratio: auto; touch-action: none; }
+.calibrate-photos, .calibrate-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.calibrate-settings { display: grid; gap: .4rem; }
+.calibrate-settings input[type=number] { width: 6rem; }
 .travel-buttons { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
 
 /* ---------- Dorfgrundriss ---------- */
