@@ -808,8 +808,16 @@ button.plus { width: 1.9em; height: 1.9em; padding: 0; border-radius: 50%; line-
 .map-overlay .world-map { width: min(100%, 1300px); }
 /* Beamer-Seite (/?beamer): nur die Karte, möglichst groß */
 .beamer { padding: .5rem; min-height: 100vh; background: var(--bg, #1d150c); }
-.beamer-bar { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; padding-inline: 4rem; }
+.beamer-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .5rem; padding-inline: 4rem; }
+@media (max-width: 640px) {
+  .beamer-bar { padding: 2.2rem .25rem 0; }
+  .beamer-bar select { flex: 1 1 100%; }
+  .beamer-hint { display: none; }
+}
 .beamer-bar select { width: auto; }
+.beamer-role { font-weight: bold; padding: .25em .7em; border-radius: 6px; background: #b8860b; color: #000; letter-spacing: .03em; }
+.beamer-fs-ask { position: fixed; inset: 0; z-index: 50; width: 100%; height: 100%; border: 0; border-radius: 0; background: rgba(0,0,0,.75); color: #fff; font-size: 3rem; cursor: pointer; }
+.beamer-role.anzeige { background: #2f7fd6; color: #fff; }
 .beamer-open { margin-bottom: .5rem; }
 /* Deko des Event-Layouts würde mit auf den Tisch projiziert */
 body:has(.beamer.calibrated) .theme-deco { display: none; }
