@@ -15,11 +15,11 @@
   {
    "key": "7oiw0c52",
    "name": "Befana Schneefall",
-   "classId": null,
+   "classId": 10,
    "abilityIds": [],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-24T19:44:54.345Z",
+   "geaendert": "2026-12-24T19:50:06.093Z",
    "campaignId": 1
   }
  ]
