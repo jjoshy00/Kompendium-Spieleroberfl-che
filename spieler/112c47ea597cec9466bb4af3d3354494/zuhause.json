@@ -1,16 +1,4 @@
 {
  "v": 1,
- "charaktere": {},
- "neu": [
-  {
-   "key": "tl3tyxkp",
-   "name": "Unbenannter Charakter",
-   "classId": null,
-   "abilityIds": [],
-   "portrait": null,
-   "entwurf": true,
-   "geaendert": "2026-12-24T17:35:20.760Z",
-   "campaignId": 1
-  }
- ]
+ "charaktere": {}
 }
