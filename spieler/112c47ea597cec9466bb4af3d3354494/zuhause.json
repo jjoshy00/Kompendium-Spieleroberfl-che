@@ -3,16 +3,6 @@
  "charaktere": {},
  "neu": [
   {
-   "key": "7oiw0c52",
-   "name": "Befana Schnefall",
-   "classId": null,
-   "abilityIds": [],
-   "portrait": null,
-   "entwurf": true,
-   "geaendert": "2026-12-24T19:44:46.544Z",
-   "campaignId": 1
-  },
-  {
    "key": "tl3tyxkp",
    "name": "Unbenannter Charakter",
    "classId": null,
@@ -20,6 +10,16 @@
    "portrait": null,
    "entwurf": true,
    "geaendert": "2026-12-24T17:35:20.760Z",
+   "campaignId": 1
+  },
+  {
+   "key": "7oiw0c52",
+   "name": "Befana Schneefall",
+   "classId": null,
+   "abilityIds": [],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-24T19:44:54.345Z",
    "campaignId": 1
   }
  ]
