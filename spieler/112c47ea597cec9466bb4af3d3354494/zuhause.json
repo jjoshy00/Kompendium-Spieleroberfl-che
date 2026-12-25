@@ -3,16 +3,6 @@
  "charaktere": {},
  "neu": [
   {
-   "key": "tl3tyxkp",
-   "name": "Unbenannter Charakter",
-   "classId": null,
-   "abilityIds": [],
-   "portrait": null,
-   "entwurf": true,
-   "geaendert": "2026-12-24T17:35:20.760Z",
-   "campaignId": 1
-  },
-  {
    "key": "7oiw0c52",
    "name": "Befana Schneefall",
    "classId": 10,
@@ -80,6 +70,18 @@
     "405:1601": 1,
     "405:644": 1
    }
+  },
+  {
+   "key": "tl3tyxkp",
+   "name": "Digga",
+   "classId": 6,
+   "abilityIds": [
+    54
+   ],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-25T13:08:10.777Z",
+   "campaignId": 1
   }
  ]
 }
