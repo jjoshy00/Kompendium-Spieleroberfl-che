@@ -4,12 +4,12 @@
  "neu": [
   {
    "key": "ys4hyj39",
-   "name": "Quinn",
-   "classId": null,
+   "name": "Ranni",
+   "classId": 2,
    "abilityIds": [],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-25T16:02:57.224Z",
+   "geaendert": "2026-12-25T16:04:11.108Z",
    "campaignId": 1
   }
  ]
