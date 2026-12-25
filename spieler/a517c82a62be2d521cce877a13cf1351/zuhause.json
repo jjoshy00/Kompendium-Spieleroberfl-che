@@ -7,11 +7,12 @@
    "name": "Joni",
    "classId": 10,
    "abilityIds": [
-    95
+    95,
+    99
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-25T11:58:19.299Z",
+   "geaendert": "2026-12-25T11:58:41.175Z",
    "campaignId": 1
   }
  ]
