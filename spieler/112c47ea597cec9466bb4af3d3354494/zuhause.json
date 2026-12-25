@@ -109,7 +109,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-25T13:18:42.561Z",
+   "geaendert": "2026-12-25T13:28:52.854Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
@@ -127,13 +127,14 @@
      "slot": "legs"
     },
     {
-     "templateId": 1620,
-     "slot": "torso"
+     "templateId": 1624,
+     "slot": "off"
     }
    ],
    "kauf": {
     "405:1604": 1,
-    "405:1575": 1
+    "405:1575": 1,
+    "405:1624": 1
    }
   }
  ]
