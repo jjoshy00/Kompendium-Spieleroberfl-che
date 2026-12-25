@@ -188,8 +188,8 @@
     },
     "build": "mittel"
    },
-   "entwurf": true,
-   "geaendert": "2026-12-16T22:36:10.991Z",
+   "entwurf": false,
+   "geaendert": "2026-12-25T13:54:01.844Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
