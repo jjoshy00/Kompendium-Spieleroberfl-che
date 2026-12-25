@@ -1,1 +1,16 @@
-{}
+{
+ "v": 1,
+ "charaktere": {},
+ "neu": [
+  {
+   "key": "ys4hyj39",
+   "name": "Unbenannter Charakter",
+   "classId": null,
+   "abilityIds": [],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-25T15:12:25.859Z",
+   "campaignId": 1
+  }
+ ]
+}
