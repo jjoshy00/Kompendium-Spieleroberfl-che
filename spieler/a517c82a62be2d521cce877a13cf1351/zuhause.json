@@ -1,1 +1,16 @@
-{}
+{
+ "v": 1,
+ "charaktere": {},
+ "neu": [
+  {
+   "key": "ckee293n",
+   "name": "Unbenannter Charakter",
+   "classId": null,
+   "abilityIds": [],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-25T11:57:11.637Z",
+   "campaignId": 1
+  }
+ ]
+}
