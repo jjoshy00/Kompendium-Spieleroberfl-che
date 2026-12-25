@@ -14,10 +14,35 @@
     7,
     1
    ],
-   "portrait": null,
+   "portrait": {
+    "parts": {
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "kleidung": "magier.png",
+     "augen": "mandel.png",
+     "augenbrauen": "duenn.png",
+     "extras": "wangenroete.png",
+     "mund": "lippen.png",
+     "bart": null,
+     "nase": "klein.png",
+     "haare": "dutt.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#c58a63",
+     "kleidung": "#6a3d9a",
+     "augen": "#b22222",
+     "mund": "#d98a8a",
+     "haare": "#c2185b",
+     "augenbrauen": "#c2185b",
+     "bart": "#f4f4f4"
+    },
+    "race": "wichtel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-25T16:05:30.456Z",
-   "campaignId": 1
+   "geaendert": "2026-12-25T16:09:46.190Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
