@@ -83,10 +83,35 @@
     61,
     66
    ],
-   "portrait": null,
+   "portrait": {
+    "parts": {
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "kleidung": "krieger.png",
+     "augen": "mandel.png",
+     "augenbrauen": "wuetend.png",
+     "extras": null,
+     "mund": "skeptisch.png",
+     "bart": null,
+     "nase": "knubbel.png",
+     "haare": "locken-kurz.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#af7651",
+     "kleidung": "#3a3a3a",
+     "augen": "#e0b23a",
+     "mund": "#7a4a3c",
+     "haare": "#a33b20",
+     "augenbrauen": "#a33b20",
+     "bart": "#2e7d4f"
+    },
+    "race": "wichtel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-25T13:10:18.157Z",
-   "campaignId": 1
+   "geaendert": "2026-12-25T13:15:15.406Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
