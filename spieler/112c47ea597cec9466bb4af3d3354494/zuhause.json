@@ -1,6 +1,5 @@
 {
  "v": 1,
- "charaktere": {},
  "neu": [
   {
    "key": "7oiw0c52",
@@ -136,13 +135,6 @@
     "405:1575": 1,
     "405:1624": 1
    }
-  }
- ],
- "wuensche": [
-  {
-   "key": "ca3wvtdv",
-   "text": "Mir fehlt noch was zum Notizen eintragen oder zum eintragen der Geschichte/des Charakters von der Spielfigur",
-   "geaendert": "2026-12-25T13:50:33.502Z"
   }
  ]
 }
