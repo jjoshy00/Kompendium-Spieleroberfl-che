@@ -6,10 +6,12 @@
    "key": "ckee293n",
    "name": "Joni",
    "classId": 10,
-   "abilityIds": [],
+   "abilityIds": [
+    95
+   ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-25T11:58:10.301Z",
+   "geaendert": "2026-12-25T11:58:19.299Z",
    "campaignId": 1
   }
  ]
