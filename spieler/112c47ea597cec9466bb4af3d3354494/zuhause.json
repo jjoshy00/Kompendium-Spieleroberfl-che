@@ -51,7 +51,7 @@
     "build": "mittel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-25T12:58:10.982Z",
+   "geaendert": "2026-12-25T12:58:12.923Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
@@ -63,6 +63,10 @@
     {
      "templateId": 1584,
      "slot": "main"
+    },
+    {
+     "templateId": 1601,
+     "slot": "torso"
     },
     {
      "templateId": 1611,
