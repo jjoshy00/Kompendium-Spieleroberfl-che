@@ -15,11 +15,13 @@
    "name": "Unbenannter Charakter",
    "classId": 7,
    "abilityIds": [
-    68
+    68,
+    71,
+    70
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-26T20:48:13.965Z",
+   "geaendert": "2026-12-26T20:48:34.461Z",
    "campaignId": 1
   }
  ]
