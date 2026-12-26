@@ -40,12 +40,12 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-26T23:57:51.646Z",
+   "geaendert": "2026-12-26T23:58:14.007Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
-    "dex": 3,
-    "cha": 2
+    "dex": 4,
+    "cha": 1
    }
   }
  ]
