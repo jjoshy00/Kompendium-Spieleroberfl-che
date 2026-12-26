@@ -49,12 +49,18 @@
     "build": "mittel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-26T20:52:24.033Z",
+   "geaendert": "2026-12-26T20:52:25.693Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
     "str": 5
    },
+   "anlegen": [
+    {
+     "templateId": 1580,
+     "slot": "main"
+    }
+   ],
    "kauf": {
     "405:1580": 1
    }
