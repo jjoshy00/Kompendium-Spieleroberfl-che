@@ -2629,6 +2629,52 @@ button.practice-ability:disabled { cursor: default; }
 .memory-pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .memory-pad button { font-size: 1.8em; padding: 10px; }
 .memory-icon { width: 1.4em; height: 1.4em; vertical-align: middle; }
+
+/* ---------- Pfadkarte für Spieler (26.12.2026): Hintergrund wie im Kampf, Wege als Spielkarten ---------- */
+.pathmap-screen { position: fixed; inset: 0; z-index: 900; overflow: auto; padding: 10px; background: #1c1a22 center / cover no-repeat fixed; color: #fff4d8; }
+.pathmap-screen::before { content: ''; position: fixed; inset: 0; background: linear-gradient(#0008, #0004 40%, #000a); pointer-events: none; }
+.pathmap-screen .pathmap-play { position: relative; max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+.pathmap-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.pathmap-top h2 { margin: 0; font-family: var(--font-title); color: #fbe7b0; text-shadow: 0 2px 6px #000; }
+.pathmap-top .game-icon, .pathmap-status .game-icon, .pathmap-card-actions .game-icon, .pathmap-rules h2 .game-icon { width: 1.2em; height: 1.2em; vertical-align: -.25em; }
+.pathmap-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 8px 12px; border-radius: 8px; background: #1e1810cc; }
+.pathmap-mode { display: inline-flex; border: 2px solid #d4a017; border-radius: 8px; overflow: hidden; }
+.pathmap-mode button { border: 0; border-radius: 0; margin: 0; background: transparent; color: #fff4d8; }
+.pathmap-mode button.active { background: #d4a017; color: #2b2118; font-weight: 700; }
+.pathmap-with { color: #e8d9b5; }
+.pathmap-msg { margin: 0; padding: 8px 12px; border-radius: 8px; background: #1e1810dd; }
+.pathmap-msg.ok { background: #2f6b3add; } .pathmap-msg.bad { background: #8a2a22dd; }
+.pathmap-ask { margin: 4px 0 0; text-align: center; font-family: var(--font-title); color: #fbe7b0; text-shadow: 0 2px 6px #000; }
+.pathmap-hand { display: flex; justify-content: center; gap: 16px; padding: 8px 4px 4px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.pathmap-card { flex: none; width: 230px; display: flex; flex-direction: column; gap: 8px; scroll-snap-align: center; transform: rotate(var(--rot)); transition: transform .2s; animation: pathmap-deal .45s ease-out both; animation-delay: calc(var(--i) * 110ms); }
+.pathmap-card:hover { transform: translateY(-8px) rotate(0); }
+.pathmap-card .item-card { width: 100%; }
+@keyframes pathmap-deal { from { opacity: 0; transform: translateY(40px) rotate(0); } }
+.pathmap-card-art { font-size: 18cqw; }
+.pathmap-card-art .game-icon { position: absolute; left: 8%; top: 8%; width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 .6cqw 1.6cqw #000c); }
+.pathmap-card-fail.unknown { color: #6d6256; }
+.pathmap-card-hint { font-size: 3.6cqw; color: #6d6256; font-style: italic; text-align: center; }
+.pathmap-card-hint.ok { color: #2f6b3a; font-style: normal; font-weight: 700; }
+.pathmap-card-game { font-size: 3.8cqw; text-align: center; }
+.pathmap-card-actions { display: flex; flex-direction: column; gap: 6px; }
+.pathmap-card-actions button { margin: 0; display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+.pathmap-card-actions button small { font-weight: 400; opacity: .85; }
+.pathmap-manual { align-self: center; padding: 6px 10px; border-radius: 8px; background: #1e1810cc; }
+.pathmap-manual input { width: 60px; margin-left: 6px; display: inline-block; }
+.pathmap-lower { display: grid; grid-template-columns: 3fr 2fr; gap: 10px; }
+.pathmap-lower.no-map { grid-template-columns: 1fr; }
+.pathmap-mappanel .pathmap-svg { max-height: 45vh; }
+.pathmap-screen .pathmap-log { padding: 8px 12px; border-radius: 8px; background: #1e1810cc; max-height: 45vh; overflow: auto; }
+.pathmap-screen .pathmap-log p { margin: 0 0 6px; }
+.pathmap-screen .pathmap-log .muted { color: #d8c9a6; }
+.pathmap-screen .pathmap-attempt { background: #fff7dfee; }
+.pathmap-rules { max-width: 640px; max-height: 85vh; overflow: auto; }
+.pathmap-rules section h3 { margin: 12px 0 4px; }
+@media (max-width: 760px) {
+  .pathmap-hand { justify-content: flex-start; }
+  .pathmap-card { width: min(72vw, 250px); transform: none; }
+  .pathmap-lower { grid-template-columns: 1fr; }
+}
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
