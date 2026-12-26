@@ -1787,7 +1787,7 @@ label.button-like { display: inline-flex; align-items: center; justify-content: 
 .plan-block.kind-vorlesen { border-left-color: var(--accent); background: rgba(200, 170, 110, .10); }
 .plan-block.kind-vorlesen .plan-text { font-family: var(--font-story); font-size: 1.08em; font-style: italic; }
 .plan-block.kind-kampf { border-left-color: var(--danger); }
-.plan-block.kind-aufgabe { border-left-color: var(--good); }
+.plan-block.kind-setting .plan-text { font-family: var(--font-story); color: #c9d6f7; }
 .plan-block.done { opacity: .5; }
 .plan-block.current { opacity: 1; box-shadow: 0 0 0 2px var(--accent); }
 .plan-block-body { flex: 1; min-width: 0; }
