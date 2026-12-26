@@ -5,11 +5,13 @@
   {
    "key": "8mvau4gy",
    "name": "Brunhilde Bombast",
-   "classId": null,
-   "abilityIds": [],
+   "classId": 12,
+   "abilityIds": [
+    125
+   ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-26T23:39:47.922Z",
+   "geaendert": "2026-12-26T23:45:39.010Z",
    "campaignId": 1
   }
  ]
