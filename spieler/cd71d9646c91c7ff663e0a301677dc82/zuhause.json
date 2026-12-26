@@ -8,11 +8,13 @@
    "classId": 12,
    "abilityIds": [
     125,
-    126
+    126,
+    124,
+    129
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-26T23:46:16.803Z",
+   "geaendert": "2026-12-26T23:49:07.296Z",
    "campaignId": 1
   }
  ]
