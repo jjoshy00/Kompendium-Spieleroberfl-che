@@ -1,6 +1,14 @@
 {
  "v": 1,
- "charaktere": {},
+ "charaktere": {
+  "1": {
+   "skill": {},
+   "slots": {},
+   "notizen": "Etwas verschrobene alte Dame (vielelicht so wie Sids Oma? Ice Age)",
+   "basis": "2026-12-26T18:36:18.377Z",
+   "geaendert": "2026-12-26T20:46:36.395Z"
+  }
+ },
  "neu": [
   {
    "key": "3cbp5r6n",
