@@ -14,10 +14,36 @@
     127,
     133
    ],
-   "portrait": null,
+   "portrait": {
+    "race": "wichtel",
+    "parts": {
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "kleidung": "weste.png",
+     "augen": "schraeg.png",
+     "augenbrauen": "duenn.png",
+     "extras": "sommersprossen-wenig.png",
+     "mund": "laecheln.png",
+     "bart": null,
+     "nase": "klein.png",
+     "haare": "dutt.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#f1c9ac",
+     "kleidung": "#6a3d9a",
+     "augen": "#b22222",
+     "mund": "#d98a8a",
+     "haare": "#a33b20",
+     "augenbrauen": "#a33b20",
+     "bart": "#a33b20"
+    },
+    "build": "mittel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-26T23:51:18.305Z",
-   "campaignId": 1
+   "geaendert": "2026-12-26T23:56:04.280Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
