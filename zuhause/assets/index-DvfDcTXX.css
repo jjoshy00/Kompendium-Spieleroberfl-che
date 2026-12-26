@@ -2605,6 +2605,30 @@ button.practice-ability:disabled { cursor: default; }
 .conn-chip.off, .conn-chip.wait { color: var(--muted, #999); background: rgba(128, 128, 128, 0.12); }
 .conn-link { display: inline-flex; align-items: center; gap: 6px; }
 @keyframes conn-pulse { 50% { opacity: 0.55; } }
+
+/* Pfadkarte (Minispiel, 26.12.2026) */
+.pathmap-play { max-width: 900px; margin: 0 auto; }
+.pathmap-svg { width: 100%; max-height: 55vh; border: 2px solid #7b6a52; border-radius: 8px; background: #efe2c2; }
+.pathmap-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.pathmap-choice { display: flex; flex-direction: column; gap: 6px; padding: 10px; border: 2px solid #b8a27c; border-radius: 8px; background: #fbf4e2; color: #2b2118; }
+.pathmap-choice strong { font-size: 1.15em; color: #2b2118; }
+.pathmap-choice .muted { color: #6b5a45; }
+.pathmap-attempt { color: #2b2118; }
+.pathmap-attempt .muted { color: #6b5a45; }
+.pathmap-choice em { color: #6b5a45; font-size: 0.9em; }
+.pathmap-need { padding: 8px; border-radius: 6px; background: #3a3022; color: #fff4d8; }
+.pathmap-need .big { font-size: 1.4em; font-weight: 700; color: #f2c14e; margin-right: 6px; }
+.pathmap-need small { display: block; color: #e8d9b5; margin-top: 2px; }
+.pathmap-need.free { background: #3f7d4a; }
+.pathmap-attempt { padding: 10px; border: 2px solid #d4a017; border-radius: 8px; background: #fff7df; margin: 8px 0; }
+.pathmap-log { margin-top: 10px; font-size: 0.9em; color: #6b5a45; }
+.pathmap-log p { margin: 2px 0; }
+.reaction-pad { height: 160px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.6em; font-weight: 700; color: #fff; background: #9a3b2f; user-select: none; cursor: pointer; }
+.reaction-pad.go { background: #2f9e4f; }
+.memory-show { font-size: 2.4em; text-align: center; min-height: 1.4em; margin: 8px 0; }
+.memory-pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.memory-pad button { font-size: 1.8em; padding: 10px; }
+.memory-icon { width: 1.4em; height: 1.4em; vertical-align: middle; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
