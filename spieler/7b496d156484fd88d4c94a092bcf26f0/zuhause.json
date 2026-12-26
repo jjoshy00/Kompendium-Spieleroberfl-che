@@ -1,5 +1,6 @@
 {
  "v": 1,
+ "charaktere": {},
  "neu": [
   {
    "key": "3cbp5r6n",
@@ -40,7 +41,7 @@
     "build": "mittel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-26T20:54:36.754Z",
+   "geaendert": "2026-12-26T20:55:31.367Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
