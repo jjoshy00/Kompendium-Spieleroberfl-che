@@ -15,7 +15,6 @@
     133
    ],
    "portrait": {
-    "race": "wichtel",
     "parts": {
      "ohren": "klein.png",
      "basis": "rund.png",
@@ -31,17 +30,17 @@
     },
     "colors": {
      "basis": "#f1c9ac",
-     "kleidung": "#6a3d9a",
+     "kleidung": "#1e2f5a",
      "augen": "#b22222",
      "mund": "#d98a8a",
-     "haare": "#a33b20",
-     "augenbrauen": "#a33b20",
+     "haare": "#3b4fa8",
+     "augenbrauen": "#2b1d14",
      "bart": "#a33b20"
     },
-    "build": "mittel"
+    "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-26T23:56:04.280Z",
+   "geaendert": "2026-12-26T23:57:07.282Z",
    "campaignId": 1,
    "race": "wichtel"
   }
