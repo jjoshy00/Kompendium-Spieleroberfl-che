@@ -22,10 +22,36 @@
     76,
     79
    ],
-   "portrait": null,
+   "portrait": {
+    "race": "wichtel",
+    "parts": {
+     "ohren": "klein.png",
+     "basis": "rund.png",
+     "kleidung": "kittel.png",
+     "augen": "muede.png",
+     "augenbrauen": "monobraue.png",
+     "extras": null,
+     "mund": "neutral.png",
+     "bart": null,
+     "nase": "stups.png",
+     "haare": "wirbel.png",
+     "kopfbedeckung": "zipfelmuetze.png"
+    },
+    "colors": {
+     "basis": "#e3ae8c",
+     "kleidung": "#7a1c1c",
+     "augen": "#b22222",
+     "mund": "#7a4a3c",
+     "haare": "#5a3a22",
+     "augenbrauen": "#2b1d14",
+     "bart": "#f4f4f4"
+    },
+    "build": "mittel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-26T20:49:00.912Z",
-   "campaignId": 1
+   "geaendert": "2026-12-26T20:51:27.975Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
