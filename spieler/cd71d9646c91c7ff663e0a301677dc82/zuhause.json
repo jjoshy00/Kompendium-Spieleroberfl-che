@@ -7,11 +7,12 @@
    "name": "Brunhilde Bombast",
    "classId": 12,
    "abilityIds": [
-    125
+    125,
+    126
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-26T23:45:39.010Z",
+   "geaendert": "2026-12-26T23:46:16.803Z",
    "campaignId": 1
   }
  ]
