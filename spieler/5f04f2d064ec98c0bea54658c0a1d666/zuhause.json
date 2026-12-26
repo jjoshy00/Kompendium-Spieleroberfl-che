@@ -160,6 +160,22 @@
    "parentId": null,
    "key": "s6cywkhw2w",
    "at": "2026-12-26T12:55:51.996Z"
+  },
+  {
+   "op": "share",
+   "characterId": 3,
+   "id": -798289294,
+   "share": {
+    "mode": "kampagne",
+    "characterId": 3,
+    "campaignId": 1,
+    "characterIds": [],
+    "userIds": [],
+    "write": false
+   },
+   "gmHidden": false,
+   "key": "heljtomxru",
+   "at": "2026-12-26T12:55:59.247Z"
   }
  ]
 }
