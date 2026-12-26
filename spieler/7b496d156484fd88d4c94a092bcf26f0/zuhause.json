@@ -1,5 +1,14 @@
 {
  "v": 1,
+ "charaktere": {
+  "1": {
+   "skill": {},
+   "slots": {},
+   "notizen": "- Etwas verschrobene alte Dame (vielelicht so wie Sids Oma? Ice Age)\n- Aber liebevoll",
+   "basis": "2026-12-26T18:36:18.377Z",
+   "geaendert": "2026-12-26T20:46:52.193Z"
+  }
+ },
  "neu": [
   {
    "key": "3cbp5r6n",
@@ -40,7 +49,7 @@
     "build": "mittel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-26T20:52:47.042Z",
+   "geaendert": "2026-12-26T20:53:18.952Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
@@ -52,13 +61,18 @@
      "slot": "main"
     },
     {
+     "templateId": 1615,
+     "slot": "feet"
+    },
+    {
      "templateId": 1620,
      "slot": "torso"
     }
    ],
    "kauf": {
     "405:1580": 1,
-    "405:1620": 1
+    "405:1620": 1,
+    "405:1615": 1
    }
   }
  ]
