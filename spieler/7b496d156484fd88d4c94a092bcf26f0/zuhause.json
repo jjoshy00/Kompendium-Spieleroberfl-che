@@ -14,10 +14,12 @@
    "key": "3cbp5r6n",
    "name": "Unbenannter Charakter",
    "classId": 7,
-   "abilityIds": [],
+   "abilityIds": [
+    68
+   ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-26T20:48:07.835Z",
+   "geaendert": "2026-12-26T20:48:13.965Z",
    "campaignId": 1
   }
  ]
