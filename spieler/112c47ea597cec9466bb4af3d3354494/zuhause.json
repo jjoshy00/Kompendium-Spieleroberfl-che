@@ -74,11 +74,12 @@
    "classId": 4,
    "abilityIds": [
     46,
-    45
+    45,
+    43
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-27T12:03:19.907Z",
+   "geaendert": "2026-12-27T12:03:23.792Z",
    "campaignId": 1
   }
  ]
