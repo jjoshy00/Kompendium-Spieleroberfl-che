@@ -2734,6 +2734,49 @@ button.practice-ability:disabled { cursor: default; }
 /* Spieler in der Simulation des Spielleiters (27.12.2026) */
 .sim-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9000; background: #7a1f1f; color: #fff; text-align: center; font-weight: bold; font-size: 0.85rem; padding: 4px 8px; pointer-events: none; }
 .sim-controls { display: inline-flex; gap: 4px; }
+
+/* Spielleiter-Menü Gruppe */
+.gm-group { display: grid; gap: 12px; max-width: 900px; }
+.group-picker { display: flex; flex-wrap: wrap; gap: 6px; }
+.group-picker button { border-left: 6px solid; }
+.group-picker button.active { font-weight: bold; outline: 2px solid var(--accent, #d9a441); }
+.group-members { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.group-actions .group-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin-bottom: 10px; }
+.group-actions .group-row .grow { flex: 1 1 220px; }
+
+/* SL-Kampf: kurzes Ereignisprotokoll oben und Ziel der letzten Aktion (27.12.2026) */
+.combat-ticker { list-style: none; margin: 4px 0 8px; padding: 6px 10px; background: rgba(0,0,0,.35); border-radius: 8px; display: grid; gap: 3px; font-size: .92em; }
+.combat-ticker li { opacity: .7; display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.combat-ticker li.newest { opacity: 1; font-weight: 600; }
+.combat-ticker .ticker-who { color: #ffcf6b; white-space: nowrap; }
+.target-badge { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 8px; background: #c0392b; color: #fff; font-size: .75em; font-weight: bold; vertical-align: middle; }
+.combatant.targeted { outline: 3px solid #e74c3c; outline-offset: 1px; }
+.combatant .target-badge { position: absolute; top: 2px; left: 2px; margin: 0; z-index: 2; }
+tr.last-target { box-shadow: inset 4px 0 0 #e74c3c; background: rgba(231, 76, 60, .12); }
+.approval-popup { z-index: 2000; }
+.approval-popup .approval-text { font-size: 1.15em; font-weight: 600; }
+
+/* A4-Druckansicht für Begegnungen und Wesen (27.12.2026) */
+.print-view { max-width: 820px; margin: 0 auto; padding: 16px; background: #fffdf7; color: #222; font-family: Georgia, serif; }
+.print-view h1 { font-family: var(--font-title); margin: 0 0 10px; color: #4a2c12; }
+.print-view h2 { font-family: var(--font-title); border-bottom: 2px solid #8a5a2b; margin: 0 0 4px; color: #4a2c12; }
+.print-view h3 { margin: 0 0 4px; font-family: var(--font-title); color: #4a2c12; }
+.print-view h4 { margin: 8px 0 2px; font-size: .95em; text-transform: uppercase; letter-spacing: .04em; color: #7a4a20; }
+.print-view ul { margin: 0; padding-left: 18px; }
+.print-view li { margin: 2px 0; }
+.print-bar { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.print-sub { margin: 0 0 6px; color: #555; }
+.print-notes { font-style: italic; color: #444; white-space: pre-wrap; }
+.print-encounter { margin-bottom: 26px; }
+.print-enemy { border: 1px solid #c9b18a; border-radius: 6px; padding: 8px 10px; margin: 8px 0; break-inside: avoid; }
+.print-enemy-head { display: flex; gap: 10px; align-items: flex-start; }
+.print-enemy-head img { width: 84px; height: 84px; object-fit: contain; }
+@media print {
+  .print-view { max-width: none; padding: 0; background: #fff; }
+  .print-encounter { break-before: page; }
+  .print-encounter:first-of-type { break-before: auto; }
+  .print-view .no-print, .sim-banner, .theme-layer, .update-hint { display: none !important; }
+}
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
