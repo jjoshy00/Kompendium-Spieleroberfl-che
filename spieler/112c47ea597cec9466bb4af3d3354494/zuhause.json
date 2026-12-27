@@ -80,10 +80,35 @@
     51,
     42
    ],
-   "portrait": null,
+   "portrait": {
+    "parts": {
+     "ohren": "haengend.png",
+     "basis": "rund.png",
+     "kleidung": "magier.png",
+     "augen": "muede-wimpern.png",
+     "augenbrauen": "buschig.png",
+     "extras": "falten.png",
+     "mund": "frech.png",
+     "bart": null,
+     "nase": "klein.png",
+     "haare": "locken-kurz.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#805235",
+     "kleidung": "#1b4d2e",
+     "augen": "#e0b23a",
+     "mund": "#d98a8a",
+     "haare": "#c2185b",
+     "augenbrauen": "#c2185b",
+     "bart": "#a33b20"
+    },
+    "race": "wichtel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-27T12:05:31.625Z",
-   "campaignId": 1
+   "geaendert": "2026-12-27T12:08:36.966Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
