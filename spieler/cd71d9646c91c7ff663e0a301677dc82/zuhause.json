@@ -40,7 +40,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-27T00:05:47.634Z",
+   "geaendert": "2026-12-27T00:06:46.391Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
@@ -49,12 +49,12 @@
    },
    "anlegen": [
     {
-     "templateId": 1595,
-     "slot": "feet"
+     "templateId": 1584,
+     "slot": "main"
     },
     {
-     "templateId": 1600,
-     "slot": "hands"
+     "templateId": 1595,
+     "slot": "feet"
     },
     {
      "templateId": 1601,
