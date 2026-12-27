@@ -142,11 +142,12 @@
    "classId": 10,
    "abilityIds": [
     95,
-    96
+    96,
+    98
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-27T12:31:20.197Z",
+   "geaendert": "2026-12-27T12:32:19.724Z",
    "campaignId": 1
   }
  ]
