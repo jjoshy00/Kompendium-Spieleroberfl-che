@@ -136,6 +136,16 @@
     "405:1601": 1,
     "405:644": 1
    }
+  },
+  {
+   "key": "b27rydao",
+   "name": "Unbenannter Charakter",
+   "classId": null,
+   "abilityIds": [],
+   "portrait": null,
+   "entwurf": true,
+   "geaendert": "2026-12-27T08:06:45.304Z",
+   "campaignId": 1
   }
  ]
 }
