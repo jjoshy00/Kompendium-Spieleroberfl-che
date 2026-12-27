@@ -2686,6 +2686,50 @@ button.practice-ability:disabled { cursor: default; }
 .online-players > button.conn-chip { cursor: pointer; border: none; font: inherit; }
 .online-list { position: absolute; top: calc(100% + 6px); right: 0; z-index: 50; display: flex; flex-direction: column; gap: 0.35rem; min-width: 14rem; padding: 0.6rem 0.75rem; }
 .online-row { display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; }
+
+/* ---------- Spielleiter am Handy und Tablet (27.12.2026) ---------- */
+/* Kampftabelle: unter 1100 px Breite je Teilnehmer eine Karte statt einer breiten Tabellenzeile. */
+@media (max-width: 1100px) {
+  .combat-table, .combat-table tbody { display: block; }
+  .combat-table thead { display: none; }
+  .combat-table tr {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 10px; align-items: end;
+    padding: 10px 8px; border-bottom: 1px solid var(--line, rgba(255,255,255,.12));
+  }
+  .combat-table td { display: block; padding: 0; border: none; }
+  .combat-table td.c-turn { display: none; }
+  .combat-table tr.turn { box-shadow: inset 4px 0 0 var(--accent); }
+  .combat-table td.c-name, .combat-table td.c-act { grid-column: 1 / -1; }
+  .combat-table td.c-name { order: -2; }
+  .combat-table tr.turn td.c-name strong::before { content: '▶ '; color: var(--accent); }
+  .combat-table td[data-label]::before { content: attr(data-label); display: block; font-size: 0.75rem; color: var(--muted, #aaa); margin-bottom: 2px; }
+  .combat-table td.c-none { display: none; }
+  .combat-table td.c-act { display: flex; flex-wrap: wrap; gap: 6px; }
+  .combat-table td.c-act button.small { padding: 6px 12px; font-size: 0.95rem; }
+  .combat-table td.c-name > button, .combat-table td.c-name .fifty { margin: 4px 4px 0 0; }
+  .combat-table .stepper input { width: 3.4em; }
+}
+/* Handy quer und Tablet hochkant: zwei Teilnehmer-Karten nebeneinander, etwas größer. */
+@media (min-width: 700px) and (max-width: 1100px) {
+  .combat-table tbody { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .combat-table tr { border: 1px solid var(--line, rgba(255,255,255,.12)); border-radius: 10px; grid-template-columns: 1fr 1fr; }
+}
+
+/* Handy: Kopfleiste kompakter, Hauptreiter in einer wischbaren Zeile. */
+@media (max-width: 700px) {
+  .is-gm .topbar { gap: 4px 8px; padding-top: 4px; padding-bottom: 4px; padding-right: 48px; }
+  .is-gm .topbar .brand { font-size: 1rem; }
+  .is-gm .topbar-user { flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+  .is-gm .topbar-user .topbar-name { display: none; }
+  .gm-app > nav.tabs, .gm-app nav.tabs.sub-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .gm-app > nav.tabs::-webkit-scrollbar, .gm-app nav.tabs.sub-tabs::-webkit-scrollbar { display: none; }
+  .gm-app nav.tabs > button { flex: 0 0 auto; }
+  .plan-toc { max-height: 34vh; overflow: auto; }
+}
+/* Handy quer (niedrig): Kopfleiste nicht klebend, damit mehr Platz bleibt. */
+@media (max-height: 500px) and (orientation: landscape) {
+  .plan-toc { max-height: 60vh; }
+}
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
