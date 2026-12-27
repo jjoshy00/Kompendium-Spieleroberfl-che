@@ -1,5 +1,6 @@
 {
  "v": 1,
+ "charaktere": {},
  "neu": [
   {
    "key": "7oiw0c52",
@@ -108,12 +109,12 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-25T13:28:52.854Z",
+   "geaendert": "2026-12-27T07:58:54.859Z",
    "campaignId": 1,
    "race": "wichtel",
    "skill": {
     "str": 2,
-    "con": 2,
+    "con": 1,
     "wis": 1
    },
    "anlegen": [
