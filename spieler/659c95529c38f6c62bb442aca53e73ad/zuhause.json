@@ -1,12 +1,3 @@
 {
- "v": 1,
- "charaktere": {
-  "9": {
-   "skill": {},
-   "slots": {},
-   "aktion": "loeschen",
-   "basis": "2026-12-27T12:13:24.808Z",
-   "geaendert": "2026-12-27T12:16:22.370Z"
-  }
- }
+ "v": 1
 }
