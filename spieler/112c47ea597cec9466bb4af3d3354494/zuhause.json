@@ -148,10 +148,35 @@
     104,
     105
    ],
-   "portrait": null,
+   "portrait": {
+    "parts": {
+     "ohren": "haengend.png",
+     "basis": "rund.png",
+     "kleidung": "gauner.png",
+     "augen": "mandel.png",
+     "augenbrauen": "buschig.png",
+     "extras": "sommersprossen-wenig.png",
+     "mund": "laecheln.png",
+     "bart": null,
+     "nase": "klein.png",
+     "haare": "dutt.png",
+     "kopfbedeckung": null
+    },
+    "colors": {
+     "basis": "#f5d3bb",
+     "kleidung": "#3a3a3a",
+     "augen": "#c98f2a",
+     "mund": "#d98a8a",
+     "haare": "#7a2e8f",
+     "augenbrauen": "#7a2e8f",
+     "bart": "#c2185b"
+    },
+    "race": "wichtel"
+   },
    "entwurf": true,
-   "geaendert": "2026-12-27T12:33:12.208Z",
-   "campaignId": 1
+   "geaendert": "2026-12-27T12:34:35.842Z",
+   "campaignId": 1,
+   "race": "wichtel"
   }
  ]
 }
