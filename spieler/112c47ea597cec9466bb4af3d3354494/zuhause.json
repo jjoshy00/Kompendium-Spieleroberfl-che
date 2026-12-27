@@ -174,12 +174,18 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-27T12:35:15.665Z",
+   "geaendert": "2026-12-27T12:35:17.736Z",
    "campaignId": 1,
    "race": "wichtel",
    "kauf": {
     "405:1584": 1
-   }
+   },
+   "anlegen": [
+    {
+     "templateId": 1584,
+     "slot": "main"
+    }
+   ]
   }
  ]
 }
