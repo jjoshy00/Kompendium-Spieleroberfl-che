@@ -73,11 +73,12 @@
    "name": "Keinerweißdas",
    "classId": 4,
    "abilityIds": [
-    46
+    46,
+    45
    ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-27T12:03:11.085Z",
+   "geaendert": "2026-12-27T12:03:19.907Z",
    "campaignId": 1
   }
  ]
