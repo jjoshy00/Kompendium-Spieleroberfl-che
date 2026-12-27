@@ -2848,6 +2848,22 @@ tr.last-target { box-shadow: inset 4px 0 0 #e74c3c; background: rgba(231, 76, 60
 
 .trug-image { cursor: zoom-in; }
 .trug-image-failed { padding: 1.5rem; text-align: center; border: 2px dashed var(--line, #8a7a5a); border-radius: 8px; }
+
+/* Kampfbedienung (Runde vom 27.12.2026) */
+.combatant.targetable { cursor: pointer; animation: targetable-pulse 1.4s ease-in-out infinite; }
+@keyframes targetable-pulse { 0%, 100% { box-shadow: 0 0 0 1px rgba(255,214,102,.35); } 50% { box-shadow: 0 0 0 3px rgba(255,214,102,.9); } }
+.combatant.selected { border-color: #ff3b2f !important; box-shadow: 0 0 0 4px #ff3b2f, 0 0 18px rgba(255,59,47,.7) !important; transform: translateY(-4px) scale(1.04); animation: none; }
+.target-badge.chosen { background: #ff3b2f; color: #fff; font-weight: 700; }
+.act-edge { position: fixed; inset: 0; pointer-events: none; z-index: 900; border: 5px solid #ffd166; animation: act-edge 1.2s ease-in-out infinite; }
+.act-edge.gm { border-color: #ff8a3d; }
+@keyframes act-edge { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.combat-toast { position: fixed; left: 50%; top: 12px; transform: translateX(-50%); z-index: 2000; max-width: min(92vw, 520px); padding: .7rem 1rem; border-radius: 10px; background: #b3261e; color: #fff; font-weight: 600; box-shadow: 0 6px 24px rgba(0,0,0,.5); display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; cursor: pointer; }
+.combat-toast small { flex-basis: 100%; font-weight: 400; opacity: .8; }
+.end-turn-hint { position: sticky; top: 4px; z-index: 50; }
+.end-turn-hint .end-turn-big { animation: act-edge 1.2s ease-in-out infinite; }
+.combat-decided { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: .5rem 0; padding: .7rem 1rem; border: 3px solid #2e9e5b; border-radius: 10px; background: rgba(46,158,91,.18); font-size: 1.1rem; }
+.combat-error { font-size: 1.05rem; font-weight: 600; padding: .5rem .8rem; border: 2px solid currentColor; border-radius: 8px; cursor: pointer; }
+.boost-select { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
