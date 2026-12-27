@@ -174,7 +174,7 @@
     "race": "wichtel"
    },
    "entwurf": true,
-   "geaendert": "2026-12-27T12:38:38.481Z",
+   "geaendert": "2026-12-27T12:38:42.161Z",
    "campaignId": 1,
    "race": "wichtel",
    "kauf": {
@@ -203,7 +203,7 @@
     }
    ],
    "skill": {
-    "cha": 1,
+    "cha": 2,
     "dex": 2,
     "wis": 1
    }
