@@ -71,11 +71,13 @@
   {
    "key": "b27rydao",
    "name": "Keinerweißdas",
-   "classId": null,
-   "abilityIds": [],
+   "classId": 4,
+   "abilityIds": [
+    46
+   ],
    "portrait": null,
    "entwurf": true,
-   "geaendert": "2026-12-27T12:02:06.673Z",
+   "geaendert": "2026-12-27T12:03:11.085Z",
    "campaignId": 1
   }
  ]
