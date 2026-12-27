@@ -2427,9 +2427,9 @@ button.practice-ability:disabled { cursor: default; }
 @keyframes pulse-border { 50% { border-color: #fff4d8; } }
 .stealth-screen { position: fixed; inset: 0; z-index: 900; background: var(--bg, #f3ead6); overflow: auto; padding: 10px; }
 .stealth-lock { max-width: 460px; }
-.stealth-lockbar { position: relative; height: 46px; border-radius: 8px; background: #3a3440; margin: 12px 0; cursor: pointer; touch-action: manipulation; }
+.stealth-lockbar { container-type: inline-size; position: relative; height: 46px; border-radius: 8px; background: #3a3440; margin: 12px 0; cursor: pointer; touch-action: manipulation; }
 .stealth-lockbar .zone { position: absolute; top: 0; bottom: 0; background: #4caf50; opacity: 0.85; }
-.stealth-lockbar .needle { position: absolute; top: -4px; bottom: -4px; width: 4px; margin-left: -2px; background: #ffd54a; box-shadow: 0 0 6px #ffd54a; }
+.stealth-lockbar .needle { position: absolute; left: 0; top: -4px; bottom: -4px; width: 4px; margin-left: -2px; will-change: transform; background: #ffd54a; box-shadow: 0 0 6px #ffd54a; }
 .stealth-pins { display: flex; gap: 8px; }
 .stealth-pins span { width: 18px; height: 30px; border-radius: 4px; background: #9a8f80; }
 .stealth-pins span.set { background: #4caf50; } .stealth-pins span.now { background: #ffd54a; }
@@ -2892,6 +2892,68 @@ tr.last-target { box-shadow: inset 4px 0 0 #e74c3c; background: rgba(231, 76, 60
 .combat-rows .combatant-avatar, .combat-rows .combatant-avatar img, .combat-rows .combatant-avatar canvas { max-width: 56px; max-height: 56px; }
 .combat-rows .combat-arena { min-height: 64px; padding: .4rem; }
 @media (max-width: 600px) { .combat-arena .arena-who { font-size: 1rem; } }
+
+.gift-modal { text-align: center; max-width: 420px; animation: gift-pop .35s cubic-bezier(.3,1.6,.5,1); }
+.gift-icon { font-size: 3rem; }
+.gift-icon img { width: 72px; height: 72px; }
+.gift-card { max-width: 260px; margin: .5rem auto; }
+@keyframes gift-pop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+.lock-start { font-weight: 700; font-size: 1.1rem; text-align: center; animation: pulse 1.2s infinite; }
+.stealth-lock { user-select: none; touch-action: manipulation; }
+@keyframes pulse { 50% { opacity: .55; } }
+
+.minigame-entry-row { display: flex; gap: .4rem; align-items: center; }
+.minigame-entry-row .stealth-entry { flex: 1; }
+
+.book.flutter { animation: book-flutter-strong 0.5s ease-in-out infinite; outline: 3px solid #ff5a4a; outline-offset: 2px; position: relative; }
+@keyframes book-flutter-strong { 0%,100% { transform: rotate(0) translateY(0); } 25% { transform: rotate(-12deg) translateY(-6px); } 75% { transform: rotate(12deg) translateY(-6px); } }
+.book-wrong { position: absolute; top: -1.4em; left: 0; right: 0; text-align: center; color: #ff8a7a; font-weight: 700; font-style: normal; font-size: .85rem; }
+.riddle-note-img, .riddle-wall-img { width: 100%; max-width: 420px; border-radius: 8px; display: block; margin: 0 auto 6px; }
+/* Mehr Animation beim Fallen (Runde vom 27.12.2026, Punkt 93): Karte wackelt, sackt weg, Totenkopf springt auf. */
+.combatant.dead { animation: fall-down 1.1s ease-out 1; }
+@keyframes fall-down {
+  0% { opacity: 1; filter: none; transform: none; }
+  15% { transform: translateX(-6px) rotate(-4deg); filter: brightness(1.8) saturate(0); }
+  30% { transform: translateX(6px) rotate(4deg); }
+  45% { transform: translateX(-3px) rotate(-2deg); opacity: 1; }
+  100% { opacity: .4; filter: grayscale(1); transform: translateY(4px) rotate(0); }
+}
+.combatant.dead .dead-mark { animation: skull-pop .7s cubic-bezier(.3,1.8,.5,1) .35s both; }
+@keyframes skull-pop { from { transform: scale(0) rotate(-30deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .combatant.dead, .combatant.dead .dead-mark { animation: none; } }
+
+.gm-turn-enemy { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .6rem .8rem; margin: .5rem 0; border: 2px solid #d9573c; border-radius: 10px; background: rgba(217,87,60,.15); animation: pulse-border 1.4s infinite; }
+.gm-turn-who { font-size: 1.15rem; margin-right: .5rem; }
+
+.zug-plan { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .5rem .7rem; margin: .4rem 0; border: 2px dashed #8fa8d9; border-radius: 10px; background: rgba(120,150,220,.12); }
+.zug-plan.ready { border-style: solid; border-color: #ffd54a; background: rgba(255,213,74,.15); animation: pulse-border 1.2s infinite; }
+
+.report-table { width: 100%; border-collapse: collapse; }
+.report-table th, .report-table td { padding: .3rem .5rem; text-align: right; border-bottom: 1px solid rgba(255,255,255,.1); }
+.report-table th:first-child, .report-table td:first-child { text-align: left; }
+.report-table tr.gegner td { color: #e8a49a; }
+.combat-reports ul { list-style: none; padding: 0; }
+.quickbar { position: fixed; left: 50%; transform: translateX(-50%); z-index: 40; display: flex; gap: 2px; padding: 4px; max-width: calc(100vw - 16px); overflow-x: auto;
+  background: rgba(20,24,22,.94); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 4px 18px #0008; }
+.quickbar.unten { bottom: 8px; }
+.quickbar.rechts { right: 4px; left: auto; top: 50%; transform: translateY(-50%); flex-direction: column; max-height: calc(100vh - 140px); overflow-y: auto; }
+.quickbar button { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 52px; padding: 4px 6px; background: transparent; border: none; color: var(--text); font-size: .7rem; }
+.quickbar button img, .quickbar button .game-icon { width: 24px; height: 24px; }
+.quickbar.klein .qb-label { display: none; }
+.quickbar button > span:not(.qb-label) { font-size: 1.3rem; line-height: 24px; }
+@media (min-width: 700px) { .quickbar.klein .qb-label { display: block; } }
+.quickbar.gross button { min-width: 64px; font-size: .78rem; }
+.quickbar.gross button img { width: 30px; height: 30px; }
+.quickbar-show { position: fixed; right: 10px; z-index: 40; border-radius: 50%; width: 40px; height: 40px; padding: 0; }
+.quickbar-show.unten { bottom: 10px; } .quickbar-show.rechts { top: 50%; }
+.quickbar-pick { list-style: none; padding: 0; max-height: 50vh; overflow: auto; }
+.quickbar-pick li { display: flex; gap: .3rem; align-items: center; padding: 2px 0; }
+.has-quickbar-unten { padding-bottom: 72px; }
+.quickbar-editor label:has(> input[type="checkbox"]) { display: flex; flex-direction: row; align-items: center; gap: .5rem; }
+.quickbar-editor label > input[type="checkbox"] { width: auto; margin: 0; }
+.quickbar-pick li label { flex: 1; }
+body.has-quickbar-unten .ideas-toast { bottom: 76px; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
