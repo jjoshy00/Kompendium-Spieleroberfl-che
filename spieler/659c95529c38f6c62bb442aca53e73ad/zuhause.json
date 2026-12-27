@@ -1,23 +1,4 @@
 {
  "v": 1,
- "charaktere": {},
- "neu": [
-  {
-   "key": "7rfg44i9",
-   "name": "Newt",
-   "classId": 3,
-   "abilityIds": [
-    21,
-    22,
-    29,
-    24,
-    27,
-    28
-   ],
-   "portrait": null,
-   "entwurf": true,
-   "geaendert": "2026-12-27T12:05:53.433Z",
-   "campaignId": 1
-  }
- ]
+ "charaktere": {}
 }
