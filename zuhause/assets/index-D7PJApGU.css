@@ -2989,6 +2989,11 @@ body.has-quickbar-unten .ideas-toast { bottom: 76px; }
   background: radial-gradient(ellipse at 42% 25%, #374939, #283c32 35%, #1c2b26 75%, #172522); border-radius: 8px; margin: 6px 0; }
 .dice-set-actions { display: flex; gap: 6px; }
 @media (max-width: 520px) { .dice-set-list { grid-template-columns: 1fr; } .dice-preview { height: 92px; } }
+
+/* Würfelfeld passt in die Tafel (Auftrag 30.12.2026): Tafel so breit wie das Feld plus Innenabstand, höchstens die verfügbare Breite. */
+.dice-show-box:has(.dice-tray) { max-width: min(592px, 100%); box-sizing: border-box; }
+.dice-show-box .dice-tray { width: 100%; max-width: 560px; box-sizing: border-box; margin-left: auto; margin-right: auto; }
+.dice-show.quick .dice-show-box .dice-tray { max-width: 420px; }
 /* Heimvariante (E-01): Ergänzungen zu styles.css */
 .home { max-width: 1100px; margin: 0 auto; padding: 1rem; padding-bottom: 5rem; }
 .home-login { max-width: 420px; margin: 3rem auto; }
